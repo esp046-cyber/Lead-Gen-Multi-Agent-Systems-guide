@@ -1,0 +1,2823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>n8n Sales/Lead Gen Multi-Agent Systems Guide 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #1a1a1a;
+            line-height: 1.6;
+            padding: 1%;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 100%;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+            color: #ffffff;
+            padding: 3% 1%;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 1%;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        .subtitle {
+            font-size: 0.85rem;
+            opacity: 0.95;
+            font-weight: 400;
+        }
+        
+        .content {
+            padding: 1%;
+        }
+        
+        h2 {
+            color: #ee5a24;
+            font-size: 1.1rem;
+            margin: 3% 0 2% 0;
+            padding-bottom: 1%;
+            border-bottom: 2px solid #ff6b6b;
+        }
+        
+        h3 {
+            color: #667eea;
+            font-size: 0.95rem;
+            margin: 2% 0 1% 0;
+        }
+        
+        p {
+            margin-bottom: 2%;
+            font-size: 0.85rem;
+            color: #2c3e50;
+        }
+        
+        .agent-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-left: 4px solid #667eea;
+            padding: 2%;
+            margin: 2% 0;
+            border-radius: 6px;
+        }
+        
+        .agent-card h3 {
+            margin-top: 0;
+            color: #2c3e50;
+        }
+        
+        .step {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 2%;
+            margin: 2% 0;
+            border-radius: 6px;
+        }
+        
+        .step strong {
+            color: #e67e22;
+            display: block;
+            margin-bottom: 1%;
+            font-size: 0.9rem;
+        }
+        
+        .tip {
+            background: #d1ecf1;
+            border-left: 4px solid #17a2b8;
+            padding: 2%;
+            margin: 2% 0;
+            border-radius: 6px;
+        }
+        
+        .tip::before {
+            content: "💡 TIP: ";
+            font-weight: bold;
+            color: #0c5460;
+        }
+        
+        .warning {
+            background: #f8d7da;
+            border-left: 4px solid #dc3545;
+            padding: 2%;
+            margin: 2% 0;
+            border-radius: 6px;
+        }
+        
+        .warning::before {
+            content: "⚠️ IMPORTANT: ";
+            font-weight: bold;
+            color: #721c24;
+        }
+        
+        ul, ol {
+            margin: 1% 0 2% 4%;
+            font-size: 0.85rem;
+            color: #2c3e50;
+        }
+        
+        li {
+            margin-bottom: 1%;
+        }
+        
+        code {
+            background: #2c3e50;
+            color: #00ff00;
+            padding: 0.5% 1%;
+            border-radius: 3px;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin: 0.5% 0;
+        }
+        
+        .workflow-box {
+            background: #ffffff;
+            border: 2px solid #667eea;
+            padding: 2%;
+            margin: 2% 0;
+            border-radius: 8px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2% 4%;
+            border-radius: 6px;
+            text-decoration: none;
+            margin: 1% 0;
+            font-weight: 600;
+            font-size: 0.85rem;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1%;
+            margin: 2% 0;
+        }
+        
+        @media (min-width: 768px) {
+            .grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        .feature-box {
+            background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%);
+            padding: 2%;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .feature-box h4 {
+            color: #2c3e50;
+            margin-bottom: 1%;
+            font-size: 0.9rem;
+        }
+        
+        footer {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 2% 1%;
+            text-align: center;
+            margin-top: 3%;
+            font-size: 0.75rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>2026 Sales/Lead Gen Multi-Agent Systems</h1>
+            <p class="subtitle">Complete n8n Guide for Small Business Owners</p>
+        </header>
+        
+        <div class="content">
+            <h2>🎯 What is a Multi-Agent System?</h2>
+            <p>A multi-agent system uses multiple AI agents working together to automate your sales and lead generation process. Each agent has a specific role, communicating and coordinating to qualify leads, engage prospects, and close deals 24/7.</p>
+            
+            <div class="grid">
+                <div class="feature-box">
+                    <h4>🤖 Automated</h4>
+                    <p>Works while you sleep</p>
+                </div>
+                <div class="feature-box">
+                    <h4>💰 Cost-Effective</h4>
+                    <p>Replaces multiple tools</p>
+                </div>
+                <div class="feature-box">
+                    <h4>📈 Scalable</h4>
+                    <p>Grows with your business</p>
+                </div>
+                <div class="feature-box">
+                    <h4>🎯 Intelligent</h4>
+                    <p>AI-powered decisions</p>
+                </div>
+            </div>
+
+            <h2>🏗️ Core Agent Architecture</h2>
+            
+            <div class="agent-card">
+                <h3>1️⃣ Lead Capture Agent</h3>
+                <p><strong>Role:</strong> Monitors multiple channels for new leads</p>
+                <p><strong>Sources:</strong> Website forms, social media, email, chatbots, landing pages</p>
+                <p><strong>Action:</strong> Instantly captures lead data and validates contact information</p>
+            </div>
+            
+            <div class="agent-card">
+                <h3>2️⃣ Qualification Agent</h3>
+                <p><strong>Role:</strong> Scores and categorizes leads using AI</p>
+                <p><strong>Criteria:</strong> Budget, authority, need, timeline (BANT), engagement level</p>
+                <p><strong>Action:</strong> Routes hot leads immediately, nurtures cold leads</p>
+            </div>
+            
+            <div class="agent-card">
+                <h3>3️⃣ Engagement Agent</h3>
+                <p><strong>Role:</strong> Personalizes outreach based on lead behavior</p>
+                <p><strong>Channels:</strong> Email sequences, SMS, LinkedIn messages, WhatsApp</p>
+                <p><strong>Action:</strong> Sends contextual messages, schedules follow-ups</p>
+            </div>
+            
+            <div class="agent-card">
+                <h3>4️⃣ Conversation Agent</h3>
+                <p><strong>Role:</strong> Handles two-way conversations using AI</p>
+                <p><strong>Capabilities:</strong> Answers questions, handles objections, books meetings</p>
+                <p><strong>Action:</strong> Escalates to human when needed</p>
+            </div>
+            
+            <div class="agent-card">
+                <h3>5️⃣ Analytics Agent</h3>
+                <p><strong>Role:</strong> Tracks performance and optimizes campaigns</p>
+                <p><strong>Metrics:</strong> Conversion rates, response times, ROI, funnel health</p>
+                <p><strong>Action:</strong> Generates reports, identifies bottlenecks</p>
+            </div>
+
+            <h2>🛠️ Step-by-Step n8n Setup</h2>
+            
+            <div class="step">
+                <strong>Step 1: Install n8n</strong>
+                <p>Choose your installation method:</p>
+                <ul>
+                    <li><strong>Cloud:</strong> Sign up at n8n.cloud (fastest, recommended for beginners)</li>
+                    <li><strong>Self-hosted:</strong> <code>npx n8n</code> or Docker: <code>docker run -it --rm --name n8n -p 5678:5678 n8nio/n8n</code></li>
+                    <li><strong>Desktop:</strong> Download n8n desktop app for Windows/Mac</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <strong>Step 2: Connect Your Tools</strong>
+                <p>Integrate essential platforms using n8n credentials:</p>
+                <ul>
+                    <li>CRM: HubSpot, Salesforce, Pipedrive, or Airtable</li>
+                    <li>Email: Gmail, SendGrid, Mailgun, AWS SES</li>
+                    <li>AI: OpenAI (GPT-4), Anthropic (Claude), Google AI</li>
+                    <li>Communication: Slack, Twilio SMS, WhatsApp Business</li>
+                    <li>Forms: Typeform, Google Forms, Webflow</li>
+                </ul>
+            </div>
+            
+            <div class="tip">Add credentials once in Settings → Credentials, then reuse across all workflows</div>
+            
+            <div class="step">
+                <strong>Step 3: Build Lead Capture Workflow</strong>
+                <p>Create your first workflow for capturing leads:</p>
+                <ol>
+                    <li>Add <strong>Webhook</strong> node as trigger (copy webhook URL to your forms)</li>
+                    <li>Add <strong>Extract Data</strong> node to parse form fields (name, email, phone, company)</li>
+                    <li>Add <strong>HTTP Request</strong> node to validate email using ZeroBounce or Hunter.io API</li>
+                    <li>Add <strong>CRM</strong> node (e.g., HubSpot) to create new contact</li>
+                    <li>Add <strong>Slack</strong> node to notify your team of new lead</li>
+                </ol>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>📋 Workflow Example Structure:</h4>
+                <code>Webhook → Data Validation → CRM Create Contact → Send Notification → Update Spreadsheet</code>
+            </div>
+            
+            <div class="step">
+                <strong>Step 4: Build AI Qualification Agent</strong>
+                <ol>
+                    <li>Add <strong>Schedule Trigger</strong> (runs every 15 minutes)</li>
+                    <li>Add <strong>CRM</strong> node to fetch unqualified leads</li>
+                    <li>Add <strong>OpenAI</strong> or <strong>Claude</strong> node with prompt:
+                        <code>"Analyze this lead: {name}, {company}, {website}, {message}. Score from 1-10 based on buying intent. Provide score and reasoning."</code>
+                    </li>
+                    <li>Add <strong>IF</strong> node: If score ≥ 7, route to "Hot Leads", else "Nurture"</li>
+                    <li>Add <strong>CRM Update</strong> to set lead status and score</li>
+                    <li>Add <strong>Email/SMS</strong> node for immediate hot lead outreach</li>
+                </ol>
+            </div>
+            
+            <div class="step">
+                <strong>Step 5: Build Engagement Sequences</strong>
+                <ol>
+                    <li>Create <strong>Email Sequence Workflow</strong>:
+                        <ul>
+                            <li>Day 0: Welcome email with value proposition</li>
+                            <li>Day 2: Educational content/case study</li>
+                            <li>Day 5: Social proof/testimonials</li>
+                            <li>Day 7: Special offer/booking link</li>
+                        </ul>
+                    </li>
+                    <li>Use <strong>Wait</strong> nodes between emails (2-3 days)</li>
+                    <li>Add <strong>AI personalization</strong>: Use AI to customize subject lines and content based on lead data</li>
+                    <li>Track opens/clicks with <strong>HTTP Request</strong> to email service API</li>
+                </ol>
+            </div>
+            
+            <div class="tip">Use merge tags like {{firstName}}, {{company}} for personalization. Test sequences with yourself first!</div>
+            
+            <div class="step">
+                <strong>Step 6: Build AI Conversation Agent</strong>
+                <ol>
+                    <li>Add <strong>Email Trigger</strong> or <strong>Webhook</strong> (for chatbot)</li>
+                    <li>Add <strong>Extract Email Content</strong> node</li>
+                    <li>Add <strong>CRM Search</strong> to find contact and conversation history</li>
+                    <li>Add <strong>AI Agent</strong> (OpenAI/Claude) with system prompt:
+                        <code>"You are a sales assistant for [Business]. Your goal is to answer questions, handle objections, and book qualified meetings. Be helpful and professional. If you can't answer, say you'll have a human follow up."</code>
+                    </li>
+                    <li>Add <strong>Decision Node</strong>: If "book meeting" detected, trigger Calendly link</li>
+                    <li>Add <strong>Send Email</strong> node with AI-generated response</li>
+                    <li>Add <strong>CRM Update</strong> to log conversation</li>
+                </ol>
+            </div>
+            
+            <div class="step">
+                <strong>Step 7: Build Analytics Dashboard</strong>
+                <ol>
+                    <li>Add <strong>Schedule Trigger</strong> (daily at 9 AM)</li>
+                    <li>Add multiple <strong>CRM</strong> nodes to fetch:
+                        <ul>
+                            <li>New leads (last 24 hours)</li>
+                            <li>Qualified leads count</li>
+                            <li>Meetings booked</li>
+                            <li>Deals closed</li>
+                        </ul>
+                    </li>
+                    <li>Add <strong>Function</strong> node to calculate conversion rates</li>
+                    <li>Add <strong>Google Sheets</strong> node to log daily metrics</li>
+                    <li>Add <strong>Email</strong> node to send daily report to team</li>
+                </ol>
+            </div>
+
+            <h2>🚀 Advanced Multi-Agent Patterns</h2>
+            
+            <h3>Pattern 1: Lead Enrichment Agent</h3>
+            <p>Automatically enriches leads with company data:</p>
+            <ul>
+                <li>Use <strong>Clearbit</strong> or <strong>Hunter.io</strong> API to find company size, industry, revenue</li>
+                <li>Use <strong>LinkedIn API</strong> to find decision makers</li>
+                <li>Store enriched data in CRM custom fields</li>
+            </ul>
+            
+            <h3>Pattern 2: Re-engagement Agent</h3>
+            <p>Revives cold leads automatically:</p>
+            <ul>
+                <li>Trigger on leads inactive for 30+ days</li>
+                <li>AI generates personalized "checking in" message with new value</li>
+                <li>Offers exclusive content or limited-time offer</li>
+            </ul>
+            
+            <h3>Pattern 3: Multi-Channel Orchestration</h3>
+            <p>Coordinates outreach across channels:</p>
+            <ul>
+                <li>Day 1: Email introduction</li>
+                <li>Day 3: LinkedIn connection request (if email opened)</li>
+                <li>Day 5: SMS follow-up (if no response)</li>
+                <li>Day 7: Phone call task created for sales rep (hot leads only)</li>
+            </ul>
+            
+            <div class="warning">Always comply with GDPR, CAN-SPAM, and TCPA regulations. Get explicit consent for SMS/calls.</div>
+
+            <h2>💡 Best Practices for 2026</h2>
+            
+            <div class="tip">Use GPT-4 or Claude 3.5 Sonnet for best AI responses. These models understand context and nuance better.</div>
+            
+            <div class="tip">Set up error notifications: Add "Error Trigger" workflows that alert you via Slack/email when workflows fail.</div>
+            
+            <div class="tip">A/B test everything: Create duplicate workflows with different messaging, track which performs better.</div>
+            
+            <div class="tip">Implement lead deduplication: Use "Merge" nodes and CRM search to prevent duplicate contacts.</div>
+            
+            <div class="tip">Add human handoff triggers: When AI confidence is low or lead explicitly asks for human, create task for sales team.</div>
+            
+            <div class="tip">Use sub-workflows: Create reusable workflows for common tasks (e.g., "Send Slack Notification") and call them from multiple workflows.</div>
+
+            <h2>📊 Key Metrics to Track</h2>
+            <ul>
+                <li><strong>Lead Volume:</strong> Leads captured per day/week</li>
+                <li><strong>Qualification Rate:</strong> % of leads scoring as "hot"</li>
+                <li><strong>Response Time:</strong> Time from lead capture to first engagement</li>
+                <li><strong>Engagement Rate:</strong> Email open rates, click rates, reply rates</li>
+                <li><strong>Conversion Rate:</strong> % of leads that book meetings</li>
+                <li><strong>Meeting Show Rate:</strong> % of booked meetings that attend</li>
+                <li><strong>SQL Rate:</strong> % of leads that become sales-qualified</li>
+                <li><strong>Close Rate:</strong> % of SQLs that become customers</li>
+                <li><strong>Cost per Lead:</strong> Total cost ÷ leads generated</li>
+                <li><strong>ROI:</strong> Revenue generated ÷ system cost</li>
+            </ul>
+
+            <h2>🎓 Common Challenges & Solutions</h2>
+            
+            <div class="workflow-box">
+                <h4>Challenge: AI responses feel robotic</h4>
+                <p><strong>Solution:</strong> Improve your AI prompts. Add personality guidelines, use conversation history for context, include "write naturally and conversationally" in system prompt.</p>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Challenge: Too many false positives in qualification</h4>
+                <p><strong>Solution:</strong> Refine scoring criteria, add more qualification questions, use multi-factor scoring (engagement + profile + intent).</p>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Challenge: Leads complaining about too many messages</h4>
+                <p><strong>Solution:</strong> Add frequency caps (max 1 email per 3 days), respect unsubscribes immediately, add "pause outreach" option.</p>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Challenge: Integration limits or API rate limiting</h4>
+                <p><strong>Solution:</strong> Add "Wait" nodes between bulk operations, implement batch processing, use n8n's queue mode for high-volume workflows.</p>
+            </div>
+
+            <h2>🔧 Essential n8n Nodes for Sales/Lead Gen</h2>
+            <ul>
+                <li><strong>Webhook:</strong> Receive data from external sources</li>
+                <li><strong>HTTP Request:</strong> Call APIs for enrichment and validation</li>
+                <li><strong>OpenAI / Claude:</strong> AI-powered text generation and analysis</li>
+                <li><strong>IF / Switch:</strong> Conditional logic for routing</li>
+                <li><strong>Function / Code:</strong> Custom JavaScript for complex logic</li>
+                <li><strong>Wait:</strong> Delay between actions (crucial for sequences)</li>
+                <li><strong>Schedule Trigger:</strong> Run workflows at specific times</li>
+                <li><strong>Email Send:</strong> Gmail, SendGrid, SMTP</li>
+                <li><strong>CRM nodes:</strong> HubSpot, Salesforce, Pipedrive</li>
+                <li><strong>Google Sheets:</strong> Easy data storage and reporting</li>
+                <li><strong>Slack:</strong> Team notifications</li>
+                <li><strong>Merge:</strong> Combine data from multiple sources</li>
+                <li><strong>Split in Batches:</strong> Process large datasets efficiently</li>
+            </ul>
+
+            <h2>💰 Cost Breakdown (2026 Estimates)</h2>
+            <ul>
+                <li><strong>n8n Cloud (Starter):</strong> $20/month - 5,000 executions</li>
+                <li><strong>n8n Cloud (Pro):</strong> $50/month - 25,000 executions</li>
+                <li><strong>OpenAI API:</strong> ~$0.002 per conversation (GPT-4-turbo)</li>
+                <li><strong>Claude API:</strong> ~$0.003 per conversation (Claude 3.5 Sonnet)</li>
+                <li><strong>Email Service (SendGrid):</strong> $19.95/month - 50,000 emails</li>
+                <li><strong>SMS (Twilio):</strong> $0.0079 per message</li>
+                <li><strong>CRM (HubSpot):</strong> Free - 1,000 contacts, or $45/month Pro</li>
+            </ul>
+            <p><strong>Estimated Monthly Cost for Small Business:</strong> $100-300/month for 500-1000 leads/month</p>
+
+            <h2>🎯 Quick Start Checklist</h2>
+            <ol>
+                <li>☐ Sign up for n8n cloud account</li>
+                <li>☐ Connect your CRM (HubSpot free tier recommended)</li>
+                <li>☐ Get OpenAI or Claude API key</li>
+                <li>☐ Set up email service (Gmail or SendGrid)</li>
+                <li>☐ Create Webhook workflow for lead capture</li>
+                <li>☐ Build AI qualification workflow</li>
+                <li>☐ Create 3-email nurture sequence</li>
+                <li>☐ Set up AI conversation responder</li>
+                <li>☐ Add analytics tracking to Google Sheets</li>
+                <li>☐ Test all workflows with sample data</li>
+                <li>☐ Launch and monitor for first week</li>
+                <li>☐ Iterate based on performance data</li>
+            </ol>
+
+            <h2>📚 Additional Resources</h2>
+            <ul>
+                <li><strong>n8n Documentation:</strong> docs.n8n.io</li>
+                <li><strong>n8n Community Forum:</strong> community.n8n.io</li>
+                <li><strong>Workflow Templates:</strong> n8n.io/workflows</li>
+                <li><strong>AI Prompting Guide:</strong> Learn prompt engineering for better AI responses</li>
+                <li><strong>YouTube:</strong> Search "n8n sales automation" for video tutorials</li>
+            </ul>
+
+            <div class="warning">Start simple! Build one agent at a time, test thoroughly, then add complexity. Don't try to build everything at once.</div>
+
+            <h2>💵 HOW TO MAKE MONEY WITH THIS SYSTEM</h2>
+            
+            <div class="agent-card">
+                <h3>💰 Revenue Model #1: Service Your Own Business</h3>
+                <p><strong>Revenue Potential: $5,000-50,000+/month</strong></p>
+                <ul>
+                    <li>Use this system to generate leads for your own products/services</li>
+                    <li>Automate 80% of your sales process</li>
+                    <li>Close more deals with less manual work</li>
+                    <li><strong>Example:</strong> Consulting business generating 50 qualified leads/month = 10-15 clients = $20,000+ extra revenue</li>
+                </ul>
+            </div>
+            
+            <div class="agent-card">
+                <h3>💰 Revenue Model #2: Sell as a Service (SaaS)</h3>
+                <p><strong>Revenue Potential: $2,000-20,000/month</strong></p>
+                <ul>
+                    <li>Charge clients $500-2,000/month for managing their automated sales system</li>
+                    <li>Target: Real estate agents, insurance brokers, B2B companies, coaches</li>
+                    <li>10 clients × $800/month = $8,000 recurring revenue</li>
+                    <li>Your cost: ~$50/month per client (n8n + AI APIs)</li>
+                    <li><strong>Profit margin: 85-90%</strong></li>
+                </ul>
+            </div>
+            
+            <div class="agent-card">
+                <h3>💰 Revenue Model #3: One-Time Setup Fee</h3>
+                <p><strong>Revenue Potential: $3,000-15,000 per client</strong></p>
+                <ul>
+                    <li>Charge $3,000-15,000 to build custom multi-agent systems</li>
+                    <li>1-2 week project timeline</li>
+                    <li>Deliver turnkey solution with training</li>
+                    <li><strong>Target:</strong> 2-4 clients/month = $10,000-40,000/month</li>
+                </ul>
+            </div>
+            
+            <div class="agent-card">
+                <h3>💰 Revenue Model #4: Sell Pre-Built Templates</h3>
+                <p><strong>Revenue Potential: $1,000-5,000/month passive</strong></p>
+                <ul>
+                    <li>Create n8n workflow templates for specific industries</li>
+                    <li>Sell on Gumroad, your website, or marketplaces for $97-497 each</li>
+                    <li>Include setup guide + 30-min support call</li>
+                    <li>10-20 sales/month = $2,000-5,000 passive income</li>
+                </ul>
+            </div>
+            
+            <div class="agent-card">
+                <h3>💰 Revenue Model #5: Training & Courses</h3>
+                <p><strong>Revenue Potential: $3,000-15,000/month</strong></p>
+                <ul>
+                    <li>Teach others how to build these systems</li>
+                    <li>Online course: $497-997 per student</li>
+                    <li>Group coaching: $197/month recurring</li>
+                    <li>30 students = $15,000+ revenue</li>
+                </ul>
+            </div>
+
+            <h2>🎓 ABSOLUTE BEGINNER'S TUTORIAL</h2>
+            
+            <div class="step">
+                <strong>Day 1: Your First Lead Capture (30 minutes)</strong>
+                <ol>
+                    <li>Go to <strong>n8n.cloud</strong> and create free account</li>
+                    <li>Click "New Workflow" button</li>
+                    <li>Search for "Webhook" node and drag it to canvas</li>
+                    <li>Click Webhook node → Click "Listen for Test Event"</li>
+                    <li>Copy the webhook URL (looks like: https://yourname.app.n8n.cloud/webhook/...)</li>
+                    <li>Open new tab, paste URL in browser, add <code>?name=John&email=john@test.com</code></li>
+                    <li>Press Enter - You'll see data appear in n8n!</li>
+                    <li>Add "Edit Fields" node → Connect it to Webhook</li>
+                    <li>Map the name and email fields</li>
+                    <li>Add "Google Sheets" node → Create new spreadsheet</li>
+                    <li>Click "Execute Workflow" - Your first lead is captured! 🎉</li>
+                </ol>
+                <div class="tip">Congratulations! You just built your first automation. Now you can embed this webhook in any form on your website.</div>
+            </div>
+            
+            <div class="step">
+                <strong>Day 2: Add AI Auto-Response (45 minutes)</strong>
+                <ol>
+                    <li>Get free OpenAI API key at <strong>platform.openai.com</strong></li>
+                    <li>In n8n: Settings → Credentials → Add "OpenAI"</li>
+                    <li>Paste your API key, save</li>
+                    <li>In your workflow, add "OpenAI" node after Edit Fields</li>
+                    <li>Select "Message a Model" operation</li>
+                    <li>In the prompt field, type: <code>Write a friendly welcome email for {{ $json.name }} who signed up for our service</code></li>
+                    <li>Add "Gmail" node (or "Send Email" node)</li>
+                    <li>Connect OpenAI output to email body</li>
+                    <li>Set recipient to <code>{{ $json.email }}</code></li>
+                    <li>Test it - You now have AI-powered auto-responses! 🤖</li>
+                </ol>
+            </div>
+            
+            <div class="step">
+                <strong>Day 3: Add Lead Scoring (30 minutes)</strong>
+                <ol>
+                    <li>Add another "OpenAI" node after the Webhook</li>
+                    <li>Prompt: <code>Score this lead from 1-10 based on buying intent. Email: {{ $json.email }}, Message: {{ $json.message }}. Return only the number.</code></li>
+                    <li>Add "IF" node after OpenAI</li>
+                    <li>Condition: <code>{{ $json.output }} >= 7</code></li>
+                    <li>True branch: Add "Slack" node to notify team immediately</li>
+                    <li>False branch: Add to nurture sequence (Day 4)</li>
+                    <li>Now hot leads get instant attention! 🔥</li>
+                </ol>
+            </div>
+            
+            <div class="step">
+                <strong>Day 4: Build Email Sequence (1 hour)</strong>
+                <ol>
+                    <li>Create NEW workflow: "Email Nurture Sequence"</li>
+                    <li>Add "Schedule Trigger" → Set to run daily at 9 AM</li>
+                    <li>Add "Google Sheets" node → Read leads marked "nurture"</li>
+                    <li>Add "Function" node with code:
+                        <code>return items.filter(item => {
+  const signupDate = new Date(item.json.signup_date);
+  const daysSince = (Date.now() - signupDate) / (1000*60*60*24);
+  return daysSince >= 2 && !item.json.email2_sent;
+});</code>
+                    </li>
+                    <li>Add "OpenAI" → Generate personalized email based on their info</li>
+                    <li>Add "Gmail" → Send the email</li>
+                    <li>Add "Google Sheets Update" → Mark email2_sent = true</li>
+                    <li>Repeat for email 3, 4, 5 with different day delays</li>
+                    <li>You now have automated follow-up! 📧</li>
+                </ol>
+            </div>
+            
+            <div class="step">
+                <strong>Day 5: Track Everything (30 minutes)</strong>
+                <ol>
+                    <li>In each workflow, add "Google Sheets" node at the end</li>
+                    <li>Create "Analytics" sheet with columns: Date, Workflow, Action, Lead_Email, Result</li>
+                    <li>Log every action (lead captured, email sent, meeting booked)</li>
+                    <li>Create another workflow: "Daily Report"</li>
+                    <li>Schedule it for 6 PM daily</li>
+                    <li>Count leads captured, emails sent, meetings booked</li>
+                    <li>Send summary email to yourself</li>
+                    <li>You now have full visibility! 📊</li>
+                </ol>
+            </div>
+
+            <h2>🚀 ADVANCED MONEY-MAKING TUTORIALS</h2>
+            
+            <div class="workflow-box">
+                <h4>Advanced Tutorial 1: Multi-Channel Outreach Engine</h4>
+                <p><strong>Sell this for: $5,000-8,000</strong></p>
+                <ol>
+                    <li>Create workflow that sequences: Email → LinkedIn → SMS → Call</li>
+                    <li>Use "Wait" nodes: 2 days between each channel</li>
+                    <li>Track opens/clicks to trigger next channel</li>
+                    <li>If email opened but no reply → Send LinkedIn request</li>
+                    <li>If LinkedIn accepted → Send personalized InMail</li>
+                    <li>If no response after 5 days → SMS with booking link</li>
+                    <li>If still no response → Create call task for sales rep</li>
+                    <li><strong>Result:</strong> 3-5x higher response rates vs email-only</li>
+                </ol>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Advanced Tutorial 2: AI-Powered Lead Enrichment</h4>
+                <p><strong>Sell this for: $3,000-5,000</strong></p>
+                <ol>
+                    <li>When lead enters system, extract company domain from email</li>
+                    <li>Use Clearbit API (<code>https://company.clearbit.com/v2/companies/find?domain={{domain}}</code>)</li>
+                    <li>Get: employee count, revenue, industry, tech stack</li>
+                    <li>Use Hunter.io API to find decision makers at company</li>
+                    <li>Use Clay.com or Apollo.io API to get phone numbers</li>
+                    <li>Feed all data to AI: "Is this an ideal customer? Why or why not?"</li>
+                    <li>Store enriched data in CRM with AI analysis</li>
+                    <li><strong>Result:</strong> Sales team has full context before first call</li>
+                </ol>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Advanced Tutorial 3: Meeting Booking Bot</h4>
+                <p><strong>Sell this for: $4,000-7,000</strong></p>
+                <ol>
+                    <li>Build chatbot using n8n + OpenAI + Typebot or Landbot</li>
+                    <li>Qualify leads with 4-5 questions (budget, timeline, pain points)</li>
+                    <li>AI analyzes responses and scores fit</li>
+                    <li>If qualified: Show Calendly embed or Cal.com booking link</li>
+                    <li>When meeting booked: Send confirmation email</li>
+                    <li>Send reminder 24 hours before + 1 hour before</li>
+                    <li>Create CRM deal automatically</li>
+                    <li>Send meeting prep briefing to sales rep</li>
+                    <li><strong>Result:</strong> 24/7 meeting booking, 40% show rate increase</li>
+                </ol>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Advanced Tutorial 4: Re-Engagement Campaign</h4>
+                <p><strong>Sell this for: $2,500-4,000</strong></p>
+                <ol>
+                    <li>Identify leads inactive 60+ days in CRM</li>
+                    <li>AI analyzes their original inquiry and interaction history</li>
+                    <li>Generate "Hey {{name}}, we've added {{new_feature}} since you last looked"</li>
+                    <li>Include case study similar to their use case</li>
+                    <li>Offer exclusive "win-back" discount or bonus</li>
+                    <li>Track who re-engages</li>
+                    <li>Route hot re-engaged leads to sales immediately</li>
+                    <li><strong>Result:</strong> Recover 10-15% of dead leads = free revenue</li>
+                </ol>
+            </div>
+
+            <h2>💼 INDUSTRY-SPECIFIC IMPLEMENTATIONS</h2>
+            
+            <div class="agent-card">
+                <h3>Real Estate Agents</h3>
+                <p><strong>Charge: $1,200-2,000/month</strong></p>
+                <ul>
+                    <li>Capture leads from Zillow, Realtor.com, Facebook ads</li>
+                    <li>AI asks qualifying questions: budget, location, timeline, pre-approved?</li>
+                    <li>Hot leads → Instant SMS to agent with lead details</li>
+                    <li>Auto-schedule property viewings via Calendly</li>
+                    <li>Send automated market reports monthly</li>
+                    <li>Follow up on unresponsive leads every 30 days</li>
+                </ul>
+            </div>
+            
+            <div class="agent-card">
+                <h3>Insurance Brokers</h3>
+                <p><strong>Charge: $800-1,500/month</strong></p>
+                <ul>
+                    <li>Lead magnet: "Free Insurance Quote Calculator"</li>
+                    <li>AI analyzes their situation, recommends policy types</li>
+                    <li>Instant quote email with comparison of 3 providers</li>
+                    <li>Follow-up sequence: Day 2 (testimonials), Day 5 (FAQ), Day 7 (limited offer)</li>
+                    <li>Annual renewal reminders automated</li>
+                </ul>
+            </div>
+            
+            <div class="agent-card">
+                <h3>B2B SaaS Companies</h3>
+                <p><strong>Charge: $3,000-8,000/month</strong></p>
+                <ul>
+                    <li>Free trial signup → Enrich company data → Assign to account exec</li>
+                    <li>Track product usage events → Trigger contextual emails</li>
+                    <li>If high engagement → Auto-book demo with sales</li>
+                    <li>If low engagement → Educational drip campaign</li>
+                    <li>Before trial ends → Upgrade offer with ROI calculator</li>
+                </ul>
+            </div>
+            
+            <div class="agent-card">
+                <h3>Coaches & Consultants</h3>
+                <p><strong>Charge: $600-1,200/month</strong></p>
+                <ul>
+                    <li>Lead magnet: Free assessment or quiz</li>
+                    <li>AI generates personalized results report</li>
+                    <li>Email sequence showcasing transformations</li>
+                    <li>Auto-book strategy call when lead clicks "interested"</li>
+                    <li>Post-call follow-up with proposal</li>
+                </ul>
+            </div>
+
+            <h2>📋 CLIENT PITCH TEMPLATES</h2>
+            
+            <div class="workflow-box">
+                <h4>Discovery Call Script</h4>
+                <p><strong>"How many leads do you get per month?"</strong><br>
+                <strong>"How many hours do you spend following up?"</strong><br>
+                <strong>"What's your close rate?"</strong><br>
+                <strong>"What if I could double your leads AND cut your follow-up time by 80%?"</strong></p>
+                
+                <p><strong>Your Offer:</strong><br>
+                "I'll build you a multi-agent AI system that captures leads 24/7, qualifies them instantly, and follows up automatically. You only talk to hot, ready-to-buy prospects."</p>
+                
+                <p><strong>Pricing Options:</strong></p>
+                <ul>
+                    <li>Setup: $3,000-5,000 one-time</li>
+                    <li>Monthly management: $800-1,500/month</li>
+                    <li>Or combined: $1,500/month (includes setup + management)</li>
+                </ul>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>ROI Calculator to Show Clients</h4>
+                <p><strong>Current State:</strong></p>
+                <ul>
+                    <li>100 leads/month × 2% close rate = 2 clients</li>
+                    <li>Average client value: $2,000</li>
+                    <li>Monthly revenue: $4,000</li>
+                </ul>
+                
+                <p><strong>With Your System:</strong></p>
+                <ul>
+                    <li>150 leads/month (better capture) × 5% close rate (better qualification) = 7-8 clients</li>
+                    <li>Average client value: $2,000</li>
+                    <li>Monthly revenue: $14,000-16,000</li>
+                    <li><strong>Extra revenue: $10,000-12,000/month</strong></li>
+                    <li><strong>Your fee: $1,200/month = 10:1 ROI</strong></li>
+                </ul>
+            </div>
+
+            <h2>🎯 30-DAY MONEY-MAKING ACTION PLAN</h2>
+            
+            <div class="step">
+                <strong>Week 1: Master the Basics</strong>
+                <ul>
+                    <li>Day 1-2: Complete beginner tutorials above</li>
+                    <li>Day 3-4: Build your first complete system for a test business</li>
+                    <li>Day 5: Create case study from test results</li>
+                    <li>Day 6-7: Build portfolio website showcasing your system</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <strong>Week 2: Find Your First Client</strong>
+                <ul>
+                    <li>Day 8-9: List 20 potential clients (local businesses in your network)</li>
+                    <li>Day 10-11: Create personalized video demos for top 10 prospects</li>
+                    <li>Day 12: Send outreach: "I noticed you're [problem]. I built a system that solves this. 15-min demo?"</li>
+                    <li>Day 13-14: Book and conduct 5+ demo calls</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <strong>Week 3: Close Your First Deal</strong>
+                <ul>
+                    <li>Day 15-16: Send proposals to interested prospects</li>
+                    <li>Day 17: Follow up with "One thing I forgot to mention..."</li>
+                    <li>Day 18-19: Negotiate and close first client ($3,000-5,000)</li>
+                    <li>Day 20-21: Celebrate! Then start building their system</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <strong>Week 4: Deliver & Scale</strong>
+                <ul>
+                    <li>Day 22-25: Build and deliver client system</li>
+                    <li>Day 26: Training session with client</li>
+                    <li>Day 27: Ask for testimonial and referrals</li>
+                    <li>Day 28-30: Reach out to 20 more prospects using your success story</li>
+                    <li><strong>Goal: 2-3 clients by day 30 = $6,000-15,000 revenue</strong></li>
+                </ul>
+            </div>
+
+            <h2>⚠️ COMMON MISTAKES TO AVOID</h2>
+            
+            <div class="warning">Don't build for yourself first - Build for a paying client. You'll work harder and learn faster when money is on the line.</div>
+            
+            <div class="warning">Don't overcomplicate - Start with simple lead capture + AI response. You can always add more agents later.</div>
+            
+            <div class="warning">Don't underprice - Your system saves clients 10-20 hours/week. That's worth $2,000-5,000/month minimum.</div>
+            
+            <div class="warning">Don't skip the proposal - Always send a professional written proposal. Use Proposify or PandaDoc templates.</div>
+            
+            <div class="warning">Don't promise overnight results - Set expectation: "First results in 7-14 days, full optimization in 30-60 days"</div>
+
+            <h2>🎉 FINAL SUCCESS CHECKLIST</h2>
+            <ol>
+                <li>☐ Completed all 5 beginner tutorials</li>
+                <li>☐ Built at least one complete multi-agent system</li>
+                <li>☐ Created portfolio with case study</li>
+                <li>☐ Identified 3 target industries you'll serve</li>
+                <li>☐ Created industry-specific pitch deck</li>
+                <li>☐ Listed 20 potential clients</li>
+                <li>☐ Sent outreach to 10 prospects</li>
+                <li>☐ Booked 3+ demo calls</li>
+                <li>☐ Sent first proposal</li>
+                <li>☐ Closed first client</li>
+                <li>☐ Delivered working system</li>
+                <li>☐ Got testimonial</li>
+                <li>☐ Scaling to 5+ clients</li>
+            </ol>
+
+            <h2>🎯 YOUR FIRST $10,000 MONTH BREAKDOWN</h2>
+            <div class="workflow-box">
+                <p><strong>Client 1:</strong> Real estate agent - $1,200/month recurring</p>
+                <p><strong>Client 2:</strong> Insurance broker - $900/month recurring</p>
+                <p><strong>Client 3:</strong> B2B consultant - $1,500/month recurring</p>
+                <p><strong>Client 4:</strong> Coaching business - $800/month recurring</p>
+                <p><strong>Client 5-6:</strong> One-time setup projects - $3,000 each = $6,000</p>
+                <p><strong>Total Month 1:</strong> $4,400 recurring + $6,000 one-time = <strong>$10,400</strong></p>
+                <p><strong>Total Month 2:</strong> $4,400 recurring + new clients = <strong>$10,000+</strong></p>
+            </div>
+            
+            <div class="tip">The beautiful part: Recurring revenue compounds. By month 6, you could have 15-20 clients = $20,000-30,000/month with the same amount of work!</div>
+
+            <h2>🚀 START TODAY - ACTION STEPS</h2>
+            <p>You now have EVERYTHING you need to build profitable multi-agent sales systems and make serious money. Here's what to do RIGHT NOW:</p>
+            <ol>
+                <li><strong>Pick ONE beginner tutorial</strong> - Complete it today (30-60 minutes)</li>
+                <li><strong>Build your first system</strong> - Even if imperfect, get it working</li>
+                <li><strong>Document everything</strong> - Screenshot results, save metrics</li>
+                <li><strong>Find your first prospect</strong> - Someone in your network with a lead problem</li>
+                <li><strong>Offer free pilot</strong> - "Let me build this for you free for 30 days. If it works, pay me $X/month"</li>
+            </ol>
+            
+            <div class="tip">Remember: The best system is one that's actually running and making you money, even if it's simple. Perfection is the enemy of profit. START TODAY! 💰</div>
+
+            <h2>📦 READY-TO-USE WORKFLOW TEMPLATES (COPY & PASTE)</h2>
+            <p><strong>These are complete workflows you can import into n8n and start selling TODAY!</strong></p>
+            
+            <div class="workflow-box">
+                <h4>Template 1: Simple Lead Capture to Google Sheets + Email</h4>
+                <p><strong>Sell for: $500-800 | Build time: 15 minutes</strong></p>
+                <p><strong>What it does:</strong> Captures form submissions, validates email, saves to Google Sheets, sends auto-reply</p>
+                
+                <div class="step">
+                    <strong>Node Setup:</strong>
+                    <ol>
+                        <li><strong>Webhook Node:</strong> Method: POST, Path: /lead-capture</li>
+                        <li><strong>Set Node:</strong> Extract fields:
+                            <code>name = {{ $json.body.name }}</code>
+                            <code>email = {{ $json.body.email }}</code>
+                            <code>phone = {{ $json.body.phone }}</code>
+                            <code>message = {{ $json.body.message }}</code>
+                            <code>timestamp = {{ $now }}</code>
+                        </li>
+                        <li><strong>HTTP Request Node:</strong> Validate email
+                            <code>GET https://api.hunter.io/v2/email-verifier?email={{ $json.email }}&api_key=YOUR_KEY</code>
+                        </li>
+                        <li><strong>IF Node:</strong> Condition: <code>{{ $json.data.status }} === "valid"</code></li>
+                        <li><strong>Google Sheets Node:</strong> 
+                            - Operation: Append
+                            - Columns: name, email, phone, message, timestamp, status
+                        </li>
+                        <li><strong>Gmail Node:</strong> 
+                            - To: <code>{{ $json.email }}</code>
+                            - Subject: "Thanks for reaching out, {{ $json.name }}!"
+                            - Body: "We received your message and will respond within 24 hours."
+                        </li>
+                        <li><strong>Slack Node:</strong> Send notification to #leads channel</li>
+                    </ol>
+                </div>
+                
+                <p><strong>Client Setup (5 minutes):</strong></p>
+                <code>&lt;form action="WEBHOOK_URL" method="POST"&gt;
+  &lt;input name="name" required&gt;
+  &lt;input name="email" type="email" required&gt;
+  &lt;input name="phone"&gt;
+  &lt;textarea name="message"&gt;&lt;/textarea&gt;
+  &lt;button&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</code>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Template 2: AI Lead Qualifier with Auto-Routing</h4>
+                <p><strong>Sell for: $1,500-2,500 | Build time: 30 minutes</strong></p>
+                <p><strong>What it does:</strong> Scores leads with AI, routes hot leads to sales, cold leads to nurture</p>
+                
+                <div class="step">
+                    <strong>Node Setup:</strong>
+                    <ol>
+                        <li><strong>Schedule Trigger:</strong> Every 15 minutes</li>
+                        <li><strong>Google Sheets Node:</strong> Read rows where status = "new"</li>
+                        <li><strong>OpenAI Node:</strong> Model: gpt-4-turbo
+                            <code>System: You are a lead scoring expert. Score leads 1-10 based on buying intent.
+
+Analyze this lead:
+Name: {{ $json.name }}
+Email: {{ $json.email }}
+Company: {{ $json.company }}
+Message: {{ $json.message }}
+
+Return ONLY a JSON object:
+{
+  "score": 8,
+  "reasoning": "Strong buying intent because...",
+  "recommended_action": "immediate_contact"
+}</code>
+                        </li>
+                        <li><strong>Function Node:</strong> Parse AI response
+                            <code>const response = JSON.parse($input.item.json.output);
+return {
+  json: {
+    ...items[0].json,
+    ai_score: response.score,
+    ai_reasoning: response.reasoning,
+    action: response.recommended_action
+  }
+};</code>
+                        </li>
+                        <li><strong>IF Node:</strong> <code>{{ $json.ai_score }} >= 7</code></li>
+                        <li><strong>TRUE Branch - Hot Lead:</strong>
+                            - Slack: "🔥 HOT LEAD: {{ $json.name }} - Score: {{ $json.ai_score }}"
+                            - Gmail: Send to sales rep with lead details
+                            - Google Sheets: Update status to "hot_lead"
+                        </li>
+                        <li><strong>FALSE Branch - Nurture:</strong>
+                            - Google Sheets: Update status to "nurture"
+                            - Gmail: Send educational email sequence (Day 1)
+                        </li>
+                    </ol>
+                </div>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Template 3: Meeting Booking Automation</h4>
+                <p><strong>Sell for: $2,000-3,500 | Build time: 45 minutes</strong></p>
+                <p><strong>What it does:</strong> Detects meeting requests in emails, sends Calendly link, confirms booking</p>
+                
+                <div class="step">
+                    <strong>Node Setup:</strong>
+                    <ol>
+                        <li><strong>Gmail Trigger:</strong> On new email received</li>
+                        <li><strong>OpenAI Node:</strong> Detect intent
+                            <code>Analyze this email and determine if the sender wants to schedule a meeting/call/demo.
+
+Email: {{ $json.snippet }}
+
+Return JSON:
+{
+  "wants_meeting": true/false,
+  "urgency": "high/medium/low",
+  "suggested_response": "email text"
+}</code>
+                        </li>
+                        <li><strong>Function Node:</strong> Parse response
+                            <code>const ai = JSON.parse($input.item.json.output);
+return { json: { ...items[0].json, ...ai } };</code>
+                        </li>
+                        <li><strong>IF Node:</strong> <code>{{ $json.wants_meeting }} === true</code></li>
+                        <li><strong>Gmail Reply Node:</strong>
+                            <code>Subject: Re: {{ $json.subject }}
+
+Hi {{ $json.from.name }},
+
+{{ $json.suggested_response }}
+
+Book a time that works for you: https://calendly.com/yourlink
+
+Looking forward to speaking!
+
+Best,
+[Your Name]</code>
+                        </li>
+                        <li><strong>Google Sheets Node:</strong> Log meeting request</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="workflow-box">
+                <h4>Template 4: Email Drip Campaign (5-Email Sequence)</h4>
+                <p><strong>Sell for: $1,200-2,000 | Build time: 1 hour</strong></p>
+                
+                <div class="step">
+                    <strong>Complete Code for Function Node:</strong>
+                    <code>// Get all leads from Google Sheets
+const leads = items;
+const now = new Date();
+const results = [];
+
+for (const lead of leads) {
+  const signupDate = new Date(lead.json.signup_date);
+  const daysSince = Math.floor((now - signupDate) / (1000*60*60*24));
+  
+  // Email 1: Day 0 (Welcome)
+  if (daysSince === 0 && !lead.json.email1_sent) {
+    results.push({
+      json: {
+        ...lead.json,
+        email_number: 1,
+        subject: `Welcome, ${lead.json.name}! 🎉`,
+        body: `Hi ${lead.json.name},\n\nThanks for signing up! Here's what you can expect...\n\n[Value proposition]`,
+        send: true
+      }
+    });
+  }
+  
+  // Email 2: Day 2 (Educational)
+  if (daysSince === 2 && !lead.json.email2_sent) {
+    results.push({
+      json: {
+        ...lead.json,
+        email_number: 2,
+        subject: `Here's how [Company] helped [similar client]`,
+        body: `Hi ${lead.json.name},\n\n[Case study]...`,
+        send: true
+      }
+    });
+  }
+  
+  // Email 3: Day 5 (Social Proof)
+  if (daysSince === 5 && !lead.json.email3_sent) {
+    results.push({
+      json: {
+        ...lead.json,
+        email_number: 3,
+        subject: `What our customers are saying...`,
+        body: `Hi ${lead.json.name},\n\n[Testimonials]...`,
+        send: true
+      }
+    });
+  }
+  
+  // Email 4: Day 7 (Offer)
+  if (daysSince === 7 && !lead.json.email4_sent) {
+    results.push({
+      json: {
+        ...lead.json,
+        email_number: 4,
+        subject: `Special offer inside 🎁`,
+        body: `Hi ${lead.json.name},\n\nLimited time: [Offer]...`,
+        send: true
+      }
+    });
+  }
+  
+  // Email 5: Day 10 (Last Chance)
+  if (daysSince === 10 && !lead.json.email5_sent) {
+    results.push({
+      json: {
+        ...lead.json,
+        email_number: 5,
+        subject: `Last chance - offer expires tonight`,
+        body: `Hi ${lead.json.name},\n\n[Urgency]...`,
+        send: true
+      }
+    });
+  }
+}
+
+return results;</code>
+                </div>
+            </div>
+
+            <h2>📧 SALES SCRIPTS & EMAIL TEMPLATES (COPY & PASTE)</h2>
+            
+            <div class="workflow-box">
+                <h4>Cold Outreach Email #1 - The Problem Identifier</h4>
+                <code>Subject: Quick question about [Company]'s lead follow-up
+
+Hi {{ firstName }},
+
+I noticed {{ company }} is getting leads from [source]. Quick question: how long does it typically take your team to follow up with new leads?
+
+The reason I ask: I help [industry] businesses like yours convert 30-50% more leads by automating the first 3 touchpoints with AI.
+
+Would you be open to a 15-minute demo? I can show you exactly how it works for [similar company].
+
+Best,
+[Your Name]
+
+P.S. - If timing isn't right, no worries. Mind if I follow up in a month?</code>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Cold Outreach Email #2 - The Case Study</h4>
+                <code>Subject: How [Similar Company] gets 47% more meetings
+
+Hi {{ firstName }},
+
+I just helped [Similar Company] in [industry] increase their booked meetings by 47% in 30 days.
+
+The system I built:
+✓ Captures leads from 5 sources automatically
+✓ AI qualifies them in under 60 seconds
+✓ Sends personalized follow-up within 2 minutes
+✓ Books meetings directly into their calendar
+
+Total setup time: 1 week
+Monthly cost: $800 (they're making an extra $15K/month)
+
+Want to see if this could work for {{ company }}? I have a slot Thursday at 2pm.
+
+[Your Name]</code>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Demo Call Script</h4>
+                <code><strong>Opening (2 min):</strong>
+"Thanks for jumping on, {{ name }}. Before I show you what I built, can you tell me:
+1. How many leads do you get monthly?
+2. What's your current follow-up process?
+3. What's the biggest bottleneck right now?"
+
+<strong>Demo (8 min):</strong>
+[Share screen - show live workflow]
+"Here's what happens when a lead comes in...
+→ Captured from your website in real-time
+→ AI scores them based on [criteria]
+→ Hot leads get instant Slack alert
+→ Auto-sends personalized email in 60 seconds
+→ Follows up 3 more times over 7 days
+→ Books meeting directly into your calendar
+
+All running 24/7, no human needed."
+
+<strong>Closing (5 min):</strong>
+"Based on your {{ number }} leads/month and {{ close_rate }}% close rate...
+With my system, you'd likely close {{ new_number }} instead.
+That's {{ extra_revenue }}/month in extra revenue.
+
+My fee is {{ price }}/month. 
+ROI is about {{ roi }}:1.
+
+Want me to build this for you?"</code>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Proposal Template</h4>
+                <code><strong>PROJECT SCOPE: AI-Powered Lead Generation System for {{ company }}</strong>
+
+<strong>DELIVERABLES:</strong>
+✓ Multi-channel lead capture (website, social, email)
+✓ AI-powered lead qualification and scoring
+✓ Automated email sequences (5-email nurture)
+✓ CRM integration ({{ crm }})
+✓ Meeting booking automation
+✓ Analytics dashboard
+✓ 2 hours of team training
+✓ 30 days of support & optimization
+
+<strong>TIMELINE:</strong>
+Week 1: Setup & integration
+Week 2: Testing & training
+Week 3: Live launch
+Week 4: Optimization
+
+<strong>INVESTMENT:</strong>
+Setup: ${{ setup_fee }} (one-time)
+Monthly Management: ${{ monthly_fee }}/month
+Total Year 1: ${{ total }}
+
+<strong>EXPECTED RESULTS:</strong>
+• 40-60% more qualified leads captured
+• 10x faster follow-up time
+• 30-50% higher conversion rate
+• 15-20 hours/week saved on manual follow-up
+
+<strong>GUARANTEE:</strong>
+If the system doesn't save you at least {{ hours }} hours in the first 30 days, I'll refund 100% of setup fee.
+
+Ready to start? Reply "YES" and I'll send the contract.
+
+[Your Name]</code>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Follow-up Email Sequence (After Demo)</h4>
+                <code><strong>Day 1 (Immediately after demo):</strong>
+Subject: Thanks for your time, {{ name }}
+
+Hi {{ name }},
+
+Great chatting today! Here's a quick recap:
+
+Your current state: {{ current_leads }} leads/month, {{ current_conversion }}% conversion
+With my system: {{ new_leads }} leads captured, {{ new_conversion }}% conversion
+Extra revenue: ~${{ extra_revenue }}/month
+
+Next step: I'll send a detailed proposal tomorrow with exact pricing and timeline.
+
+Any questions in the meantime?
+
+[Your Name]
+
+---
+
+<strong>Day 2 (Send proposal):</strong>
+Subject: Proposal for {{ company }} - AI Lead System
+
+Hi {{ name }},
+
+Attached is the full proposal for your AI lead generation system.
+
+TL;DR:
+• Setup: ${{ fee }} one-time
+• Management: ${{ monthly }}/month
+• Expected ROI: {{ roi }}:1
+• Start date: {{ date }}
+
+Want to hop on a quick 10-min call to go over any questions?
+
+[Calendar link]
+
+[Your Name]
+
+---
+
+<strong>Day 5 (If no response):</strong>
+Subject: One thing I forgot to mention...
+
+Hi {{ name }},
+
+Quick follow-up on the proposal I sent.
+
+One thing I forgot to mention: I'm currently onboarding {{ competitor }} (your competitor) and they're already seeing a 35% increase in qualified leads.
+
+I can only take on 2 more clients this month due to setup bandwidth.
+
+Still interested? Let me know by Friday and I can slot you in.
+
+[Your Name]
+
+---
+
+<strong>Day 8 (Final follow-up):</strong>
+Subject: Should I close your file?
+
+Hi {{ name }},
+
+Haven't heard back, so I'm assuming the timing isn't right.
+
+Should I:
+A) Close your file
+B) Follow up in 30 days
+C) Schedule a quick 5-min call to address concerns
+
+Just reply with A, B, or C.
+
+[Your Name]</code>
+            </div>
+
+            <h2>⚡ QUICK WIN WORKFLOWS (Build <1 Hour, Sell $500-1,500)</h2>
+            
+            <div class="workflow-box">
+                <h4>Quick Win #1: Review Request Automator</h4>
+                <p><strong>Sell for: $500-800 | Perfect for: Restaurants, Dentists, Salons</strong></p>
+                
+                <div class="step">
+                    <strong>Complete Workflow Code:</strong>
+                    <ol>
+                        <li><strong>Schedule Trigger:</strong> Daily at 10 AM</li>
+                        <li><strong>Google Sheets Node:</strong> Get customers from last 7 days</li>
+                        <li><strong>Function Node:</strong>
+                            <code>// Filter customers who haven't received review request
+const customers = items.filter(item => {
+  const serviceDate = new Date(item.json.service_date);
+  const daysSince = (Date.now() - serviceDate) / (1000*60*60*24);
+  return daysSince >= 3 && daysSince <= 7 && !item.json.review_request_sent;
+});
+
+return customers.map(c => ({
+  json: {
+    ...c.json,
+    review_url: `https://g.page/r/YOUR_GOOGLE_BUSINESS_ID/review`
+  }
+}));</code>
+                        </li>
+                        <li><strong>OpenAI Node:</strong> Personalize message
+                            <code>Write a friendly review request SMS for {{ $json.name }} who received {{ $json.service }} on {{ $json.service_date }}.
+
+Keep it under 140 characters and include excitement.
+End with: "Leave a review: {{ $json.review_url }}"</code>
+                        </li>
+                        <li><strong>Twilio SMS Node:</strong>
+                            - To: <code>{{ $json.phone }}</code>
+                            - Message: <code>{{ $json.output }}</code>
+                        </li>
+                        <li><strong>Google Sheets Update:</strong> Mark review_request_sent = true</li>
+                    </ol>
+                    
+                    <p><strong>Expected Results:</strong> 25-40% review response rate, 100+ new reviews in 6 months</p>
+                </div>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Quick Win #2: Appointment Reminder System</h4>
+                <p><strong>Sell for: $600-1,000 | Perfect for: Doctors, Salons, Consultants</strong></p>
+                
+                <div class="step">
+                    <strong>Complete Workflow Code:</strong>
+                    <ol>
+                        <li><strong>Schedule Trigger:</strong> Every 6 hours</li>
+                        <li><strong>Google Calendar Node:</strong> Get events for next 48 hours</li>
+                        <li><strong>Function Node:</strong>
+                            <code>const now = new Date();
+const appointments = items.filter(item => {
+  const apptTime = new Date(item.json.start.dateTime);
+  const hoursUntil = (apptTime - now) / (1000*60*60);
+  
+  // Send reminder 24 hours before
+  return hoursUntil >= 23 && hoursUntil <= 25 && !item.json.reminder_sent;
+});
+
+return appointments.map(appt => {
+  const attendee = appt.json.attendees[0];
+  return {
+    json: {
+      ...appt.json,
+      customer_name: attendee.displayName || attendee.email.split('@')[0],
+      customer_email: attendee.email,
+      appt_time: new Date(appt.json.start.dateTime).toLocaleString()
+    }
+  };
+});</code>
+                        </li>
+                        <li><strong>Gmail Node:</strong>
+                            <code>To: {{ $json.customer_email }}
+Subject: Reminder: Your appointment tomorrow
+
+Hi {{ $json.customer_name }},
+
+This is a friendly reminder about your appointment:
+
+📅 {{ $json.appt_time }}
+📍 {{ $json.location }}
+
+Need to reschedule? Reply to this email or call us.
+
+See you soon!
+[Business Name]</code>
+                        </li>
+                        <li><strong>Twilio SMS Node:</strong> Send SMS reminder too</li>
+                        <li><strong>Google Calendar Update:</strong> Add note "reminder_sent: true"</li>
+                    </ol>
+                    
+                    <p><strong>Expected Results:</strong> 60% reduction in no-shows, saves $2,000-5,000/month in lost revenue</p>
+                </div>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Quick Win #3: LinkedIn Connection Automator</h4>
+                <p><strong>Sell for: $800-1,500 | Perfect for: B2B Companies, Consultants</strong></p>
+                
+                <div class="step">
+                    <strong>Complete Workflow Code:</strong>
+                    <ol>
+                        <li><strong>Webhook Trigger:</strong> Receive LinkedIn profile URLs</li>
+                        <li><strong>HTTP Request Node:</strong> Use Phantombuster or Apify to send connection
+                            <code>POST https://api.phantombuster.com/api/v2/agents/launch
+Headers: {
+  "X-Phantombuster-Key": "YOUR_API_KEY"
+}
+Body: {
+  "id": "linkedin-network-booster",
+  "argument": {
+    "profileUrls": "{{ $json.linkedin_url }}",
+    "message": "{{ $json.connection_message }}"
+  }
+}</code>
+                        </li>
+                        <li><strong>Wait Node:</strong> 3 days</li>
+                        <li><strong>OpenAI Node:</strong> Generate follow-up message
+                            <code>Write a LinkedIn message to follow up with {{ $json.name }} at {{ $json.company }}.
+
+Context: They accepted my connection request 3 days ago.
+Goal: Start conversation about {{ $json.topic }}
+Tone: Professional, helpful, not salesy
+Length: Under 100 words</code>
+                        </li>
+                        <li><strong>Phantombuster Node:</strong> Send LinkedIn message</li>
+                        <li><strong>Google Sheets:</strong> Log all activity</li>
+                    </ol>
+                    
+                    <p><strong>Expected Results:</strong> 100-200 new connections/month, 15-25 qualified conversations</p>
+                </div>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Quick Win #4: Invoice Payment Follow-up</h4>
+                <p><strong>Sell for: $700-1,200 | Perfect for: Freelancers, Agencies, Contractors</strong></p>
+                
+                <div class="step">
+                    <strong>Complete Workflow Code:</strong>
+                    <ol>
+                        <li><strong>Schedule Trigger:</strong> Daily at 9 AM</li>
+                        <li><strong>Stripe/PayPal Node:</strong> Get unpaid invoices</li>
+                        <li><strong>Function Node:</strong>
+                            <code>const today = new Date();
+const overdueInvoices = items.filter(item => {
+  const dueDate = new Date(item.json.due_date);
+  const daysOverdue = Math.floor((today - dueDate) / (1000*60*60*24));
+  
+  // Follow up on invoices 1, 7, and 14 days overdue
+  return [1, 7, 14].includes(daysOverdue);
+}).map(inv => ({
+  json: {
+    ...inv.json,
+    daysOverdue: Math.floor((today - new Date(inv.json.due_date)) / (1000*60*60*24))
+  }
+}));
+
+return overdueInvoices;</code>
+                        </li>
+                        <li><strong>Switch Node:</strong> Route by days overdue</li>
+                        <li><strong>Day 1 Email:</strong>
+                            <code>Subject: Friendly reminder - Invoice {{ $json.invoice_number }}
+
+Hi {{ $json.customer_name }},
+
+Just a friendly heads up that invoice #{{ $json.invoice_number }} for ${{ $json.amount }} was due yesterday.
+
+View and pay: {{ $json.invoice_url }}
+
+Let me know if you have any questions!
+
+Thanks,
+[Your Name]</code>
+                        </li>
+                        <li><strong>Day 7 Email:</strong> More urgent tone</li>
+                        <li><strong>Day 14 Email:</strong> Final notice with late fee warning</li>
+                    </ol>
+                    
+                    <p><strong>Expected Results:</strong> 40% faster payment collection, saves 5-10 hours/month of manual follow-up</p>
+                </div>
+            </div>
+
+            <h2>💎 PRICING & PACKAGING STRATEGIES</h2>
+            
+            <div class="agent-card">
+                <h3>Bronze Package - "Lead Capture Starter"</h3>
+                <p><strong>Price: $800-1,200/month | Setup: $2,000</strong></p>
+                <ul>
+                    <li>✓ Multi-channel lead capture (3 sources)</li>
+                    <li>✓ Basic email validation</li>
+                    <li>✓ Auto-response email</li>
+                    <li>✓ Google Sheets integration</li>
+                    <li>✓ Slack notifications</li>
+                    <li>✓ Monthly performance report</li>
+                    <li>✗ AI qualification</li>
+                    <li>✗ Email sequences</li>
+                    <li>✗ CRM integration</li>
+                </ul>
+                <p><strong>Best for:</strong> Solo entrepreneurs, new businesses (0-100 leads/month)</p>
+            </div>
+            
+            <div class="agent-card">
+                <h3>Silver Package - "Smart Lead System" ⭐ MOST POPULAR</h3>
+                <p><strong>Price: $1,500-2,500/month | Setup: $4,000</strong></p>
+                <ul>
+                    <li>✓ Everything in Bronze, PLUS:</li>
+                    <li>✓ AI lead qualification & scoring</li>
+                    <li>✓ 5-email automated nurture sequence</li>
+                    <li>✓ CRM integration (HubSpot/Salesforce)</li>
+                    <li>✓ Hot lead instant alerts</li>
+                    <li>✓ Lead enrichment (company data)</li>
+                    <li>✓ Weekly analytics dashboard</li>
+                    <li>✓ 2 optimization sessions/month</li>
+                    <li>✗ Multi-channel outreach</li>
+                    <li>✗ Custom AI training</li>
+                </ul>
+                <p><strong>Best for:</strong> Growing businesses (100-500 leads/month)</p>
+            </div>
+            
+            <div class="agent-card">
+                <h3>Gold Package - "Enterprise Sales Machine"</h3>
+                <p><strong>Price: $4,000-8,000/month | Setup: $10,000</strong></p>
+                <ul>
+                    <li>✓ Everything in Silver, PLUS:</li>
+                    <li>✓ Multi-channel orchestration (Email, LinkedIn, SMS, Phone)</li>
+                    <li>✓ Custom AI model trained on your data</li>
+                    <li>✓ Advanced lead enrichment (10+ data points)</li>
+                    <li>✓ Meeting booking automation</li>
+                    <li>✓ Re-engagement campaigns</li>
+                    <li>✓ A/B testing automation</li>
+                    <li>✓ Custom integrations (any tool)</li>
+                    <li>✓ Dedicated success manager</li>
+                    <li>✓ Weekly strategy calls</li>
+                </ul>
+                <p><strong>Best for:</strong> Established businesses (500+ leads/month)</p>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Value-Based Pricing Calculator</h4>
+                <code><strong>Instead of charging by features, charge by VALUE:</strong>
+
+Client metrics:
+• Current leads: {{ leads }}/month
+• Current conversion rate: {{ conversion }}%
+• Current clients closed: {{ leads * conversion }}
+• Average client value: ${{ avg_value }}
+• Current monthly revenue: ${{ leads * conversion * avg_value }}
+
+With your system:
+• New leads (30% increase): {{ leads * 1.3 }}/month
+• New conversion (40% increase): {{ conversion * 1.4 }}%
+• New clients closed: {{ leads * 1.3 * conversion * 1.4 }}
+• Average client value: ${{ avg_value }}
+• NEW monthly revenue: ${{ leads * 1.3 * conversion * 1.4 * avg_value }}
+
+EXTRA REVENUE: ${{ extra_revenue }}/month
+
+Your fee (10% of extra value): ${{ extra_revenue * 0.10 }}/month
+Your setup fee (1 month value): ${{ extra_revenue * 0.10 }}
+
+<strong>This is how you justify charging $5,000-10,000/month!</strong></code>
+            </div>
+            
+            <div class="tip">Pro Tip: Always anchor pricing to ROI. "For every $1 you invest with me, you'll make $10-15 back." This makes price irrelevant.</div>
+            
+            <div class="workflow-box">
+                <h4>Upsell Opportunities (Add 50-100% More Revenue)</h4>
+                <ul>
+                    <li><strong>+$300-500/month:</strong> SMS campaigns (50 messages/day limit)</li>
+                    <li><strong>+$500-800/month:</strong> LinkedIn automation (100 connections/week)</li>
+                    <li><strong>+$200-400/month:</strong> Review management system</li>
+                    <li><strong>+$400-700/month:</strong> AI chatbot on website</li>
+                    <li><strong>+$600-1,000/month:</strong> Multi-brand management (3+ locations)</li>
+                    <li><strong>+$300-500/month:</strong> Advanced analytics & reporting</li>
+                    <li><strong>+$1,000-2,000 one-time:</strong> Custom integration (Zapier alternative)</li>
+                    <li><strong>+$500-1,000/month:</strong> White-label client portal</li>
+                </ul>
+            </div>
+
+            <h2>🎯 NICHE-SPECIFIC DEEP DIVES (Complete Implementations)</h2>
+            
+            <div class="agent-card">
+                <h3>🏠 Complete Real Estate Agent System</h3>
+                <p><strong>Charge: $1,800-3,000/month | Setup: $5,000-8,000</strong></p>
+                
+                <div class="step">
+                    <strong>Workflow 1: Multi-Source Lead Capture</strong>
+                    <ol>
+                        <li><strong>Zillow Webhook:</strong> Capture inquiry forms</li>
+                        <li><strong>Realtor.com API:</strong> Pull new leads every 15 min</li>
+                        <li><strong>Facebook Lead Ads Trigger:</strong> Instant capture</li>
+                        <li><strong>Website Form Webhook:</strong> Contact page submissions</li>
+                        <li><strong>Merge Node:</strong> Combine all sources</li>
+                        <li><strong>Deduplicate Function:</strong>
+                            <code>// Remove duplicate leads by email/phone
+const seen = new Map();
+const unique = [];
+
+for (const item of items) {
+  const key = item.json.email || item.json.phone;
+  if (!seen.has(key)) {
+    seen.set(key, true);
+    unique.push(item);
+  }
+}
+
+return unique;</code>
+                        </li>
+                        <li><strong>HubSpot/Follow Up Boss:</strong> Create contact</li>
+                    </ol>
+                </div>
+                
+                <div class="step">
+                    <strong>Workflow 2: Instant AI Qualification</strong>
+                    <ol>
+                        <li><strong>CRM Trigger:</strong> New contact created</li>
+                        <li><strong>OpenAI Node:</strong> Qualify buyer
+                            <code>Analyze this real estate lead and score 1-10:
+
+Name: {{ $json.name }}
+Budget: {{ $json.budget }}
+Location: {{ $json.location }}
+Timeline: {{ $json.timeline }}
+Pre-approved: {{ $json.preapproved }}
+Message: {{ $json.message }}
+
+Return JSON:
+{
+  "score": 8,
+  "buyer_type": "serious_buyer/tire_kicker/investor",
+  "urgency": "immediate/30days/90days/exploring",
+  "recommended_action": "call_now/schedule_showing/nurture",
+  "key_insights": "..."
+}</code>
+                        </li>
+                        <li><strong>IF Node:</strong> Score >= 8 OR urgency = "immediate"</li>
+                        <li><strong>TRUE - Hot Buyer Path:</strong>
+                            <ul>
+                                <li>SMS to agent: "🔥 HOT BUYER: {{ $json.name }}, Budget: ${{ $json.budget }}, Call: {{ $json.phone }}"</li>
+                                <li>Email to lead: "Thanks {{ $json.name }}! I'm reviewing properties in {{ $json.location }} now. I'll call you within 2 hours."</li>
+                                <li>Create task in CRM: "URGENT: Call {{ $json.name }} today"</li>
+                            </ul>
+                        </li>
+                        <li><strong>FALSE - Nurture Path:</strong> Add to email sequence</li>
+                    </ol>
+                </div>
+                
+                <div class="step">
+                    <strong>Workflow 3: Property Match Engine</strong>
+                    <ol>
+                        <li><strong>Schedule Trigger:</strong> Daily at 8 AM</li>
+                        <li><strong>CRM Node:</strong> Get active buyers</li>
+                        <li><strong>MLS API/Zillow API:</strong> Get new listings
+                            <code>GET https://api.zillow.com/listings
+Params: {
+  location: {{ $json.location }},
+  minPrice: {{ $json.budget_min }},
+  maxPrice: {{ $json.budget_max }},
+  beds: {{ $json.beds_min }},
+  listingAge: "1day"
+}</code>
+                        </li>
+                        <li><strong>Function Node:</strong> Match properties to buyers
+                            <code>// Match algorithm
+const matches = [];
+
+for (const buyer of buyers) {
+  for (const property of properties) {
+    let matchScore = 0;
+    
+    // Price match
+    if (property.price >= buyer.budget_min && property.price <= buyer.budget_max) {
+      matchScore += 40;
+    }
+    
+    // Location match
+    if (property.city === buyer.preferred_city) {
+      matchScore += 30;
+    }
+    
+    // Beds/baths match
+    if (property.beds >= buyer.beds_min) matchScore += 15;
+    if (property.baths >= buyer.baths_min) matchScore += 15;
+    
+    if (matchScore >= 70) {
+      matches.push({
+        json: {
+          buyer: buyer,
+          property: property,
+          matchScore: matchScore
+        }
+      });
+    }
+  }
+}
+
+return matches;</code>
+                        </li>
+                        <li><strong>OpenAI Node:</strong> Generate personalized email
+                            <code>Write an excited email to {{ $json.buyer.name }} about this new listing:
+
+Address: {{ $json.property.address }}
+Price: ${{ $json.property.price }}
+Beds/Baths: {{ $json.property.beds }}/{{ $json.property.baths }}
+Square Feet: {{ $json.property.sqft }}
+
+Why it matches their criteria:
+{{ $json.matchScore >= 90 ? "PERFECT MATCH!" : "Great match" }}
+
+Include: "Want to schedule a showing? Reply to this email or call me."
+
+Tone: Enthusiastic real estate agent</code>
+                        </li>
+                        <li><strong>Gmail Node:</strong> Send with property photos</li>
+                    </ol>
+                </div>
+                
+                <div class="step">
+                    <strong>Workflow 4: Showing Scheduler</strong>
+                    <ol>
+                        <li><strong>Gmail Trigger:</strong> Email replies</li>
+                        <li><strong>OpenAI Node:</strong> Detect scheduling intent</li>
+                        <li><strong>IF:</strong> wants_showing = true</li>
+                        <li><strong>Gmail Reply:</strong> "Great! Book a time: [Calendly link]"</li>
+                        <li><strong>Calendly Trigger:</strong> New event scheduled</li>
+                        <li><strong>Multi-Node Sequence:</strong>
+                            <ul>
+                                <li>Create Google Calendar event</li>
+                                <li>SMS to buyer: "Confirmed! Showing at {{ $json.property_address }} on {{ $json.datetime }}"</li>
+                                <li>SMS to agent: "Showing booked: {{ $json.buyer_name }} at {{ $json.datetime }}"</li>
+                                <li>Update CRM status: "Showing scheduled"</li>
+                            </ul>
+                        </li>
+                        <li><strong>Wait 1 day before showing:</strong></li>
+                        <li><strong>Send reminder SMS:</strong> "Reminder: Showing tomorrow at {{ $json.time }}"</li>
+                    </ol>
+                </div>
+                
+                <p><strong>Expected Results for Real Estate Agents:</strong></p>
+                <ul>
+                    <li>Capture 95% of leads vs 60% manual</li>
+                    <li>Response time: 2 minutes vs 4 hours</li>
+                    <li>40-60% more showings booked</li>
+                    <li>20-30% higher close rate</li>
+                    <li>15+ hours/week saved</li>
+                    <li>Extra commissions: $50,000-150,000/year</li>
+                </ul>
+            </div>
+            
+            <div class="agent-card">
+                <h3>🍽️ Complete Restaurant System</h3>
+                <p><strong>Charge: $900-1,500/month | Setup: $2,500-4,000</strong></p>
+                
+                <div class="step">
+                    <strong>Workflow 1: Reservation Confirmation & Reminder</strong>
+                    <ol>
+                        <li><strong>OpenTable/Resy Webhook:</strong> New reservation</li>
+                        <li><strong>Gmail Node:</strong> Send confirmation
+                            <code>Subject: Reservation Confirmed - {{ $json.restaurant_name }}
+
+Hi {{ $json.guest_name }},
+
+Your table for {{ $json.party_size }} is confirmed!
+
+📅 {{ $json.date }}
+⏰ {{ $json.time }}
+📍 {{ $json.restaurant_address }}
+
+See you soon!
+
+[Restaurant Name]
+
+P.S. - Need to modify? Reply to this email.</code>
+                        </li>
+                        <li><strong>Wait 1 day before reservation:</strong></li>
+                        <li><strong>Twilio SMS:</strong> "Hi {{ $json.guest_name }}! Reminder: Your table for {{ $json.party_size }} is tomorrow at {{ $json.time }}. See you then! Reply CANCEL to cancel."</li>
+                        <li><strong>Wait 2 hours after reservation:</strong></li>
+                        <li><strong>Review Request Workflow</strong> (see Quick Win #1)</li>
+                    </ol>
+                </div>
+                
+                <div class="step">
+                    <strong>Workflow 2: Waitlist Management</strong>
+                    <ol>
+                        <li><strong>Webhook:</strong> Guest joins waitlist (from website/QR code)</li>
+                        <li><strong>Airtable/Google Sheets:</strong> Add to waitlist with timestamp</li>
+                        <li><strong>SMS:</strong> "You're #{{ $json.position }} on the waitlist. Estimated wait: {{ $json.estimated_wait }} min. We'll text when ready!"</li>
+                        <li><strong>Manual Trigger (Host clicks "Table Ready"):</strong></li>
+                        <li><strong>Function:</strong> Get next person on waitlist</li>
+                        <li><strong>SMS:</strong> "{{ $json.guest_name }}, your table is ready! Please come to the host stand."</li>
+                        <li><strong>Wait 10 minutes:</strong></li>
+                        <li><strong>IF:</strong> Guest didn't show</li>
+                        <li><strong>Move to next person:</strong> Repeat process</li>
+                    </ol>
+                </div>
+                
+                <div class="step">
+                    <strong>Workflow 3: Special Occasion Tracker</strong>
+                    <ol>
+                        <li><strong>Schedule Trigger:</strong> Daily at 9 AM</li>
+                        <li><strong>CRM/Airtable:</strong> Get customers with birthdays/anniversaries in next 7 days</li>
+                        <li><strong>OpenAI Node:</strong> Generate personalized message</li>
+                        <li><strong>Gmail:</strong> Send special offer
+                            <code>Subject: 🎂 Happy Birthday {{ $json.name }}!
+
+Hi {{ $json.name }},
+
+Happy Birthday from all of us at {{ $json.restaurant }}!
+
+Celebrate with us: Show this email for a FREE dessert on your birthday!
+
+Book your table: {{ $json.reservation_link }}
+
+Cheers!
+[Restaurant Team]</code>
+                        </li>
+                    </ol>
+                </div>
+                
+                <p><strong>Expected Results for Restaurants:</strong></p>
+                <ul>
+                    <li>30% reduction in no-shows</li>
+                    <li>200-500 new Google reviews in 6 months</li>
+                    <li>25% increase in repeat customers</li>
+                    <li>$3,000-8,000/month in recovered revenue</li>
+                </ul>
+            </div>
+            
+            <div class="agent-card">
+                <h3>🏋️ Complete Gym/Fitness Studio System</h3>
+                <p><strong>Charge: $1,000-1,800/month | Setup: $3,000-5,000</strong></p>
+                
+                <div class="step">
+                    <strong>Workflow 1: Free Trial Lead Capture</strong>
+                    <ol>
+                        <li><strong>Facebook Lead Ad Trigger:</strong> "Free 7-Day Pass" form</li>
+                        <li><strong>Set Node:</strong> Extract lead data</li>
+                        <li><strong>Mindbody/Glofox API:</strong> Create trial member</li>
+                        <li><strong>OpenAI:</strong> Generate welcome message
+                            <code>Write an exciting welcome text for {{ $json.name }} who just signed up for a 7-day free trial at our gym.
+
+Include:
+- Welcome message
+- What to bring (workout clothes, water, towel)
+- Mention they'll receive class schedule shortly
+- Ask about fitness goals
+
+Keep under 160 characters.</code>
+                        </li>
+                        <li><strong>Twilio SMS:</strong> Send welcome + link to app</li>
+                        <li><strong>Wait 2 hours:</strong></li>
+                        <li><strong>Gmail:</strong> Send class schedule + trainer intros</li>
+                    </ol>
+                </div>
+                
+                <div class="step">
+                    <strong>Workflow 2: Trial-to-Member Conversion</strong>
+                    <ol>
+                        <li><strong>Schedule Trigger:</strong> Daily at 5 PM</li>
+                        <li><strong>Mindbody API:</strong> Get trial members (days 1, 3, 6, 7)</li>
+                        <li><strong>Function Node:</strong> Route by day
+                            <code>const segmented = {
+  day1: [],
+  day3: [],
+  day6: [],
+  day7: []
+};
+
+for (const member of items) {
+  const trialStart = new Date(member.json.trial_start);
+  const daysSince = Math.floor((Date.now() - trialStart) / (1000*60*60*24));
+  
+  if (daysSince === 1) segmented.day1.push(member);
+  if (daysSince === 3) segmented.day3.push(member);
+  if (daysSince === 6) segmented.day6.push(member);
+  if (daysSince === 7) segmented.day7.push(member);
+}
+
+return Object.values(segmented).flat();</code>
+                        </li>
+                        <li><strong>Switch Node:</strong> Route by day</li>
+                        <li><strong>Day 1 Email:</strong> "How was your first workout?"</li>
+                        <li><strong>Day 3 SMS:</strong> "Halfway through your trial! What do you think so far?"</li>
+                        <li><strong>Day 6 Email:</strong> "Last day tomorrow! Ready to join? Here's 20% off first month."</li>
+                        <li><strong>Day 7 SMS:</strong> "Trial ends today! Talk to our team to get your discount: [Phone]"</li>
+                    </ol>
+                </div>
+                
+                <div class="step">
+                    <strong>Workflow 3: Attendance Tracking & Re-engagement</strong>
+                    <ol>
+                        <li><strong>Mindbody Webhook:</strong> Class check-in</li>
+                        <li><strong>Airtable:</strong> Log attendance</li>
+                        <li><strong>Schedule Trigger:</strong> Weekly on Monday</li>
+                        <li><strong>Airtable Query:</strong> Members who haven't attended in 14+ days</li>
+                        <li><strong>OpenAI:</strong> Generate re-engagement message</li>
+                        <li><strong>SMS:</strong> "Hey {{ $json.name }}, we miss you! New classes added this week. Get back in: [Class Schedule]"</li>
+                    </ol>
+                </div>
+                
+                <p><strong>Expected Results for Gyms:</strong></p>
+                <ul>
+                    <li>45-65% trial-to-member conversion (vs 30% industry average)</li>
+                    <li>20% reduction in member churn</li>
+                    <li>50+ new members/month from trials</li>
+                    <li>$5,000-15,000/month extra revenue</li>
+                </ul>
+            </div>
+
+            <div class="tip">Remember: The best system is one that's actually running and making you money, even if it's simple. Perfection is the enemy of profit. START TODAY! 💰</div>
+
+            <h2>🔥 ADDITIONAL MONEY-MAKING WORKFLOWS (MORE CODE!)</h2>
+            
+            <div class="workflow-box">
+                <h4>Workflow #5: Instagram Lead Scraper to CRM</h4>
+                <p><strong>Sell for: $1,000-1,800 | Perfect for: E-commerce, Influencers, Agencies</strong></p>
+                
+                <div class="step">
+                    <strong>Complete Implementation:</strong>
+                    <ol>
+                        <li><strong>Schedule Trigger:</strong> Every 4 hours</li>
+                        <li><strong>HTTP Request to Apify Instagram Scraper:</strong>
+                            <code>POST https://api.apify.com/v2/acts/apify~instagram-scraper/runs
+Headers: { "Authorization": "Bearer YOUR_APIFY_TOKEN" }
+Body: {
+  "directUrls": ["https://instagram.com/{{ $json.competitor_handle }}"],
+  "resultsType": "posts",
+  "resultsLimit": 50
+}</code>
+                        </li>
+                        <li><strong>Wait for Apify to Complete:</strong>
+                            <code>GET https://api.apify.com/v2/acts/apify~instagram-scraper/runs/{{ $json.runId }}</code>
+                        </li>
+                        <li><strong>Function Node - Extract Engaged Users:</strong>
+                            <code>// Extract users who commented/liked
+const posts = $input.all();
+const engagedUsers = new Map();
+
+for (const post of posts) {
+  // Get commenters
+  if (post.json.comments) {
+    for (const comment of post.json.comments) {
+      const username = comment.ownerUsername;
+      if (!engagedUsers.has(username)) {
+        engagedUsers.set(username, {
+          username: username,
+          fullName: comment.ownerFullName || '',
+          engagement_count: 1,
+          last_comment: comment.text,
+          profile_url: `https://instagram.com/${username}`
+        });
+      } else {
+        engagedUsers.get(username).engagement_count++;
+      }
+    }
+  }
+}
+
+// Return users with 2+ engagements (higher intent)
+return Array.from(engagedUsers.values())
+  .filter(user => user.engagement_count >= 2)
+  .map(user => ({ json: user }));</code>
+                        </li>
+                        <li><strong>Hunter.io API - Find Email:</strong>
+                            <code>GET https://api.hunter.io/v2/email-finder?domain={{ $json.company_domain }}&first_name={{ $json.first_name }}&last_name={{ $json.last_name }}&api_key=YOUR_KEY</code>
+                        </li>
+                        <li><strong>HubSpot/Airtable:</strong> Create contact with source "Instagram Engagement"</li>
+                        <li><strong>Gmail:</strong> Send personalized DM offer</li>
+                    </ol>
+                    
+                    <p><strong>Expected Results:</strong> 50-100 qualified leads/week from competitor followers</p>
+                </div>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Workflow #6: E-commerce Abandoned Cart Recovery</h4>
+                <p><strong>Sell for: $1,500-2,500 | Perfect for: Shopify, WooCommerce stores</strong></p>
+                
+                <div class="step">
+                    <strong>Complete Implementation:</strong>
+                    <ol>
+                        <li><strong>Shopify Webhook:</strong> Cart abandonment trigger</li>
+                        <li><strong>Set Node - Extract Cart Data:</strong>
+                            <code>customer_email = {{ $json.email }}
+customer_name = {{ $json.customer.first_name }}
+cart_value = {{ $json.total_price }}
+cart_items = {{ $json.line_items }}
+cart_url = {{ $json.abandoned_checkout_url }}
+abandoned_at = {{ $json.created_at }}</code>
+                        </li>
+                        <li><strong>Function Node - Calculate Discount:</strong>
+                            <code>// Dynamic discount based on cart value
+const cartValue = parseFloat($input.item.json.cart_value);
+let discountPercent = 10;
+let discountCode = 'SAVE10';
+
+if (cartValue > 100) {
+  discountPercent = 15;
+  discountCode = 'SAVE15';
+}
+if (cartValue > 200) {
+  discountPercent = 20;
+  discountCode = 'SAVE20';
+}
+
+return [{
+  json: {
+    ...$input.item.json,
+    discount_percent: discountPercent,
+    discount_code: discountCode,
+    final_price: (cartValue * (1 - discountPercent/100)).toFixed(2)
+  }
+}];</code>
+                        </li>
+                        <li><strong>Wait 1 hour</strong></li>
+                        <li><strong>Email #1 - Gentle Reminder:</strong>
+                            <code>Subject: You left something behind, {{ $json.customer_name }}!
+
+Hi {{ $json.customer_name }},
+
+We noticed you didn't complete your order. Your cart is waiting:
+
+{{ #each $json.cart_items }}
+- {{ this.title }} ({{ this.quantity }}x) - ${{ this.price }}
+{{ /each }}
+
+Total: ${{ $json.cart_value }}
+
+Complete your order: {{ $json.cart_url }}
+
+Questions? Reply to this email!
+
+Best,
+[Store Name]</code>
+                        </li>
+                        <li><strong>Wait 24 hours</strong></li>
+                        <li><strong>IF:</strong> Order not completed</li>
+                        <li><strong>Email #2 - Discount Offer:</strong>
+                            <code>Subject: {{ $json.customer_name }}, here's {{ $json.discount_percent }}% off! 🎁
+
+Hi {{ $json.customer_name }},
+
+Still thinking about your cart?
+
+Here's {{ $json.discount_percent }}% off to help you decide:
+
+Code: {{ $json.discount_code }}
+
+Your new total: ${{ $json.final_price }}
+
+Offer expires in 24 hours!
+
+Shop now: {{ $json.cart_url }}
+
+[Store Name]</code>
+                        </li>
+                        <li><strong>Wait 48 hours</strong></li>
+                        <li><strong>Email #3 - Last Chance:</strong>
+                            <code>Subject: Last chance: Your {{ $json.discount_percent }}% discount expires tonight
+
+Hi {{ $json.customer_name }},
+
+This is your final reminder - your {{ $json.discount_percent }}% discount expires at midnight!
+
+Cart total with discount: ${{ $json.final_price }}
+
+Don't miss out: {{ $json.cart_url }}
+
+After tonight, this offer disappears forever.
+
+[Store Name]</code>
+                        </li>
+                        <li><strong>Klaviyo/Shopify:</strong> Track recovered revenue</li>
+                    </ol>
+                    
+                    <p><strong>Expected Results:</strong> 15-30% cart recovery rate, $5,000-20,000/month recovered revenue</p>
+                </div>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Workflow #7: Webinar Registration to Attendance Automation</h4>
+                <p><strong>Sell for: $2,000-3,500 | Perfect for: Coaches, SaaS, Training Companies</strong></p>
+                
+                <div class="step">
+                    <strong>Complete Implementation:</strong>
+                    <ol>
+                        <li><strong>Zoom Webinar Webhook:</strong> New registration</li>
+                        <li><strong>Set Node:</strong> Extract attendee data</li>
+                        <li><strong>Gmail - Immediate Confirmation:</strong>
+                            <code>Subject: You're registered! 🎉 {{ $json.webinar_title }}
+
+Hi {{ $json.first_name }},
+
+You're all set for: {{ $json.webinar_title }}
+
+📅 {{ $json.webinar_date }}
+⏰ {{ $json.webinar_time }}
+🔗 Join here: {{ $json.join_url }}
+
+Add to calendar: {{ $json.calendar_link }}
+
+What to expect:
+✓ {{ $json.learning_point_1 }}
+✓ {{ $json.learning_point_2 }}
+✓ {{ $json.learning_point_3 }}
+
+See you there!
+[Your Name]</code>
+                        </li>
+                        <li><strong>Google Calendar:</strong> Create event with reminder</li>
+                        <li><strong>Wait until 24 hours before:</strong></li>
+                        <li><strong>Email Reminder #1:</strong>
+                            <code>Subject: Tomorrow: {{ $json.webinar_title }} 🚀
+
+Hi {{ $json.first_name }},
+
+Quick reminder - our webinar is TOMORROW!
+
+{{ $json.webinar_date }} at {{ $json.webinar_time }}
+
+Join link: {{ $json.join_url }}
+
+Pro tip: Join 5 minutes early to test your audio/video.
+
+Can't wait to see you there!
+[Your Name]</code>
+                        </li>
+                        <li><strong>Wait until 1 hour before:</strong></li>
+                        <li><strong>SMS Reminder:</strong>
+                            <code>Hi {{ $json.first_name }}! Your webinar "{{ $json.webinar_title }}" starts in 1 hour. Join: {{ $json.join_url }}</code>
+                        </li>
+                        <li><strong>Wait until 5 minutes before:</strong></li>
+                        <li><strong>Email - Final Reminder:</strong>
+                            <code>Subject: LIVE in 5 minutes! Join now 👋
+
+{{ $json.first_name }}, we're going live in 5 minutes!
+
+Click to join: {{ $json.join_url }}
+
+See you in there!
+[Your Name]</code>
+                        </li>
+                        <li><strong>Zoom Webhook:</strong> Track who attended</li>
+                        <li><strong>IF:</strong> Did NOT attend</li>
+                        <li><strong>Wait 2 hours after webinar:</strong></li>
+                        <li><strong>Email - Replay:</strong>
+                            <code>Subject: Sorry we missed you - Webinar replay inside
+
+Hi {{ $json.first_name }},
+
+We missed you at today's webinar!
+
+No worries - here's the replay: {{ $json.replay_url }}
+
+Key takeaways:
+✓ {{ $json.takeaway_1 }}
+✓ {{ $json.takeaway_2 }}
+✓ {{ $json.takeaway_3 }}
+
+Watch now (available for 48 hours): {{ $json.replay_url }}
+
+[Your Name]</code>
+                        </li>
+                        <li><strong>IF:</strong> DID attend</li>
+                        <li><strong>Email - Thank You + Offer:</strong>
+                            <code>Subject: Thanks for attending! Here's your special offer 🎁
+
+Hi {{ $json.first_name }},
+
+Thanks for joining today's webinar!
+
+As promised, here's your exclusive attendee-only offer:
+
+{{ $json.offer_description }}
+
+Price: {{ $json.offer_price }} ({{ $json.discount }}% off)
+
+Claim your spot: {{ $json.offer_url }}
+
+Offer expires in 24 hours!
+
+Questions? Just reply to this email.
+
+[Your Name]</code>
+                        </li>
+                    </ol>
+                    
+                    <p><strong>Expected Results:</strong> 60-75% attendance rate (vs 30-40% without automation), 20-35% conversion to offer</p>
+                </div>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Workflow #8: Referral Program Automation</h4>
+                <p><strong>Sell for: $1,200-2,000 | Perfect for: All businesses</strong></p>
+                
+                <div class="step">
+                    <strong>Complete Implementation with Referral Tracking:</strong>
+                    <ol>
+                        <li><strong>HTTP Webhook:</strong> Customer makes purchase/signup</li>
+                        <li><strong>Function Node - Generate Unique Referral Code:</strong>
+                            <code>// Generate unique referral code for customer
+function generateReferralCode(name) {
+  const namePart = name.replace(/\s+/g, '').toUpperCase().substring(0, 4);
+  const randomPart = Math.random().toString(36).substring(2, 6).toUpperCase();
+  return namePart + randomPart;
+}
+
+const referralCode = generateReferralCode($input.item.json.customer_name);
+const referralUrl = `https://yoursite.com/?ref=${referralCode}`;
+
+return [{
+  json: {
+    ...$input.item.json,
+    referral_code: referralCode,
+    referral_url: referralUrl,
+    referrals_count: 0,
+    rewards_earned: 0
+  }
+}];</code>
+                        </li>
+                        <li><strong>Airtable - Save Referral Data:</strong>
+                            <code>Table: Referral_Customers
+Fields:
+- customer_id
+- customer_email
+- customer_name
+- referral_code
+- referral_url
+- referrals_count (default: 0)
+- rewards_earned (default: 0)
+- created_at</code>
+                        </li>
+                        <li><strong>Gmail - Send Referral Invite Email:</strong>
+                            <code>Subject: Give $50, Get $50! 🎁
+
+Hi {{ $json.customer_name }},
+
+Thanks for being an awesome customer!
+
+Want to earn rewards? Refer friends and you BOTH get $50:
+
+Your unique link: {{ $json.referral_url }}
+
+How it works:
+1. Share your link with friends
+2. They get $50 off their first purchase
+3. You get $50 credit for each referral
+
+No limit on referrals - the more you share, the more you earn!
+
+Start sharing: {{ $json.referral_url }}
+
+[Your Name]</code>
+                        </li>
+                        <li><strong>Webhook - Track Referral Clicks:</strong>
+                            <code>// When someone clicks referral link
+Webhook URL: /track-referral-click
+
+Function Node:
+const referralCode = $input.item.json.query.ref;
+
+// Look up referral in Airtable
+// Store: visitor IP, timestamp, referral_code
+// Set cookie for attribution
+
+return [{
+  json: {
+    referral_code: referralCode,
+    visitor_ip: $input.item.json.headers['x-forwarded-for'],
+    timestamp: new Date().toISOString(),
+    converted: false
+  }
+}];</code>
+                        </li>
+                        <li><strong>Webhook - Track Referral Conversion:</strong>
+                            <code>// When referred customer makes purchase
+Function Node:
+
+// Get referral code from cookie/session
+const referralCode = $input.item.json.referral_code;
+
+// Look up referrer in Airtable
+const referrer = await airtable.get(referralCode);
+
+// Increment referrals_count
+const newCount = referrer.referrals_count + 1;
+const newRewards = referrer.rewards_earned + 50;
+
+// Update Airtable
+return [{
+  json: {
+    referrer_id: referrer.customer_id,
+    referrer_email: referrer.customer_email,
+    referrer_name: referrer.customer_name,
+    new_referrals_count: newCount,
+    new_rewards: newRewards,
+    referred_customer: $input.item.json.customer_name
+  }
+}];</code>
+                        </li>
+                        <li><strong>Gmail - Notify Referrer of Reward:</strong>
+                            <code>Subject: 🎉 You earned $50! {{ $json.referred_customer }} just signed up!
+
+Hi {{ $json.referrer_name }},
+
+Great news! {{ $json.referred_customer }} just used your referral link and made a purchase.
+
+You've earned: $50 credit! 💰
+
+Your total rewards: ${{ $json.new_rewards }}
+Total referrals: {{ $json.new_referrals_count }}
+
+Keep sharing to earn more: {{ $json.referral_url }}
+
+Thanks for spreading the word!
+[Your Name]</code>
+                        </li>
+                        <li><strong>Schedule Trigger - Monthly Leaderboard:</strong>
+                            <code>// First of each month
+Airtable Query: Get top 10 referrers
+
+Function Node:
+const topReferrers = items
+  .sort((a, b) => b.json.referrals_count - a.json.referrals_count)
+  .slice(0, 10);
+
+// Create leaderboard HTML
+let leaderboard = '<h2>🏆 Top Referrers This Month</h2><ol>';
+topReferrers.forEach((ref, index) => {
+  leaderboard += `<li>${ref.json.customer_name} - ${ref.json.referrals_count} referrals ($${ref.json.rewards_earned})</li>`;
+});
+leaderboard += '</ol>';
+
+return [{ json: { leaderboard_html: leaderboard } }];</code>
+                        </li>
+                        <li><strong>Gmail - Send Leaderboard to All Customers:</strong></li>
+                    </ol>
+                    
+                    <p><strong>Expected Results:</strong> 15-25% of customers become referrers, 10-20% of new customers from referrals</p>
+                </div>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Workflow #9: AI Customer Onboarding Workflow</h4>
+                <p><strong>Sell for: $2,500-4,000 | Perfect for: SaaS, B2B Services</strong></p>
+                
+                <div class="step">
+                    <strong>Complete AI-Powered Onboarding:</strong>
+                    <ol>
+                        <li><strong>Stripe Webhook:</strong> New subscription created</li>
+                        <li><strong>OpenAI Node - Personalize Onboarding Plan:</strong>
+                            <code>Analyze this new customer and create a personalized 30-day onboarding plan:
+
+Customer: {{ $json.customer_name }}
+Company: {{ $json.company_name }}
+Industry: {{ $json.industry }}
+Plan: {{ $json.subscription_plan }}
+Use case: {{ $json.use_case }}
+
+Return a JSON object with:
+{
+  "onboarding_priority": "high/medium/low",
+  "recommended_steps": [
+    {
+      "day": 1,
+      "task": "Complete profile setup",
+      "email_subject": "...",
+      "email_body": "..."
+    },
+    {
+      "day": 3,
+      "task": "Import first dataset",
+      "email_subject": "...",
+      "email_body": "..."
+    }
+    // ... 8-10 steps total
+  ],
+  "success_metrics": ["metric1", "metric2"],
+  "recommended_resources": ["guide1", "video2"]
+}</code>
+                        </li>
+                        <li><strong>Function Node - Schedule Onboarding Emails:</strong>
+                            <code>const onboardingPlan = JSON.parse($input.item.json.output);
+const scheduledEmails = [];
+
+for (const step of onboardingPlan.recommended_steps) {
+  scheduledEmails.push({
+    json: {
+      customer_email: $input.item.json.customer_email,
+      customer_name: $input.item.json.customer_name,
+      send_on_day: step.day,
+      subject: step.email_subject,
+      body: step.email_body,
+      task: step.task
+    }
+  });
+}
+
+return scheduledEmails;</code>
+                        </li>
+                        <li><strong>Airtable - Store Onboarding Schedule:</strong></li>
+                        <li><strong>Schedule Trigger - Daily at 9 AM:</strong></li>
+                        <li><strong>Airtable Query - Get Today's Onboarding Emails:</strong>
+                            <code>// Get emails scheduled for today
+const today = new Date().toISOString().split('T')[0];
+
+Filter: signup_date + send_on_day = today
+AND email_sent = false</code>
+                        </li>
+                        <li><strong>Gmail - Send Personalized Onboarding Email:</strong></li>
+                        <li><strong>Intercom/Mixpanel API - Track Progress:</strong>
+                            <code>POST https://api.mixpanel.com/track
+Body: {
+  "event": "onboarding_email_sent",
+  "properties": {
+    "distinct_id": "{{ $json.customer_id }}",
+    "email_day": {{ $json.send_on_day }},
+    "task": "{{ $json.task }}"
+  }
+}</code>
+                        </li>
+                        <li><strong>IF - Customer Completes Task:</strong></li>
+                        <li><strong>OpenAI - Generate Congratulations + Next Step:</strong>
+                            <code>Customer {{ $json.customer_name }} just completed: {{ $json.completed_task }}
+
+Write an enthusiastic congratulations email and suggest their next step.
+
+Include:
+- Celebration of their progress
+- What they've achieved so far
+- Next recommended action
+- Estimated time to complete
+- Offer help if needed
+
+Tone: Encouraging, helpful, not pushy</code>
+                        </li>
+                        <li><strong>Gmail - Send Congratulations:</strong></li>
+                    </ol>
+                    
+                    <p><strong>Expected Results:</strong> 70-85% onboarding completion rate (vs 30-40% without automation), 50% reduction in support tickets</p>
+                </div>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Workflow #10: AI-Powered Feedback Collection & Analysis</h4>
+                <p><strong>Sell for: $1,500-2,500 | Perfect for: All businesses</strong></p>
+                
+                <div class="step">
+                    <strong>Complete Sentiment Analysis System:</strong>
+                    <ol>
+                        <li><strong>Schedule Trigger:</strong> 7 days after purchase/service</li>
+                        <li><strong>CRM/Airtable:</strong> Get recent customers who haven't given feedback</li>
+                        <li><strong>Gmail - Send Feedback Request:</strong>
+                            <code>Subject: Quick question about your experience
+
+Hi {{ $json.customer_name }},
+
+How was your experience with {{ $json.product_service }}?
+
+Rate us: [1-5 stars with clickable links]
+⭐ https://yoursite.com/feedback?rating=1&id={{ $json.customer_id }}
+⭐⭐ https://yoursite.com/feedback?rating=2&id={{ $json.customer_id }}
+⭐⭐⭐ https://yoursite.com/feedback?rating=3&id={{ $json.customer_id }}
+⭐⭐⭐⭐ https://yoursite.com/feedback?rating=4&id={{ $json.customer_id }}
+⭐⭐⭐⭐⭐ https://yoursite.com/feedback?rating=5&id={{ $json.customer_id }}
+
+Your feedback helps us improve!
+
+Thanks,
+[Your Name]</code>
+                        </li>
+                        <li><strong>Webhook - Receive Feedback Rating:</strong></li>
+                        <li><strong>IF - Rating >= 4 (Promoters):</strong>
+                            <code>// Ask for public review
+Gmail:
+Subject: We're so glad you loved it! 🎉
+
+Hi {{ $json.customer_name }},
+
+Thank you for the {{ $json.rating }}-star rating!
+
+Would you mind sharing your experience publicly?
+
+Leave a Google review: {{ $json.google_review_url }}
+
+It only takes 30 seconds and helps others discover us!
+
+Thank you!
+[Your Name]</code>
+                        </li>
+                        <li><strong>IF - Rating <= 3 (Detractors):</strong>
+                            <code>// Private feedback form
+Gmail:
+Subject: We want to make this right
+
+Hi {{ $json.customer_name }},
+
+We're sorry your experience wasn't 5-star worthy.
+
+Can you tell us what went wrong?
+
+Share feedback: {{ $json.feedback_form_url }}
+
+We'll personally review your feedback and reach out within 24 hours.
+
+[Your Name]</code>
+                        </li>
+                        <li><strong>Typeform Webhook - Receive Detailed Feedback:</strong></li>
+                        <li><strong>OpenAI - Analyze Feedback Sentiment:</strong>
+                            <code>Analyze this customer feedback and extract key insights:
+
+Customer: {{ $json.customer_name }}
+Rating: {{ $json.rating }}/5
+Feedback: "{{ $json.feedback_text }}"
+
+Return JSON:
+{
+  "sentiment": "positive/neutral/negative",
+  "main_issue": "...",
+  "category": "product_quality/customer_service/shipping/pricing/other",
+  "urgency": "high/medium/low",
+  "suggested_response": "...",
+  "action_items": ["action1", "action2"],
+  "customer_emotion": "angry/disappointed/satisfied/delighted"
+}</code>
+                        </li>
+                        <li><strong>Function Node - Categorize and Prioritize:</strong>
+                            <code>const analysis = JSON.parse($input.item.json.output);
+
+// Determine who should handle this
+let assignTo = 'support_team';
+if (analysis.urgency === 'high' || analysis.customer_emotion === 'angry') {
+  assignTo = 'customer_success_manager';
+}
+if (analysis.category === 'product_quality') {
+  assignTo = 'product_team';
+}
+
+return [{
+  json: {
+    ...$input.item.json,
+    ...analysis,
+    assign_to: assignTo,
+    follow_up_required: analysis.urgency === 'high'
+  }
+}];</code>
+                        </li>
+                        <li><strong>Slack - Alert Appropriate Team:</strong>
+                            <code>Channel: #{{ $json.assign_to }}
+
+Message:
+🚨 {{ $json.urgency.toUpperCase() }} Priority Feedback
+
+Customer: {{ $json.customer_name }}
+Rating: {{ $json.rating }}/5
+Sentiment: {{ $json.sentiment }}
+Issue: {{ $json.main_issue }}
+
+Full feedback: "{{ $json.feedback_text }}"
+
+Suggested response:
+{{ $json.suggested_response }}
+
+Action items:
+{{ $json.action_items.join('\n') }}
+
+Respond within: {{ $json.urgency === 'high' ? '2 hours' : '24 hours' }}</code>
+                        </li>
+                        <li><strong>Airtable - Log All Feedback:</strong></li>
+                        <li><strong>Schedule Trigger - Weekly Analytics:</strong>
+                            <code>Function Node - Calculate NPS:
+
+const allFeedback = items;
+const promoters = allFeedback.filter(f => f.json.rating >= 4).length;
+const detractors = allFeedback.filter(f => f.json.rating <= 2).length;
+const total = allFeedback.length;
+
+const nps = ((promoters - detractors) / total) * 100;
+
+// Categorize issues
+const issuesByCategory = {};
+allFeedback.forEach(f => {
+  const category = f.json.category;
+  issuesByCategory[category] = (issuesByCategory[category] || 0) + 1;
+});
+
+// Top complaints
+const topComplaints = Object.entries(issuesByCategory)
+  .sort((a, b) => b[1] - a[1])
+  .slice(0, 5);
+
+return [{
+  json: {
+    nps_score: nps.toFixed(1),
+    total_responses: total,
+    promoters: promoters,
+    detractors: detractors,
+    top_complaints: topComplaints,
+    sentiment_breakdown: {
+      positive: allFeedback.filter(f => f.json.sentiment === 'positive').length,
+      neutral: allFeedback.filter(f => f.json.sentiment === 'neutral').length,
+      negative: allFeedback.filter(f => f.json.sentiment === 'negative').length
+    }
+  }
+}];</code>
+                        </li>
+                        <li><strong>Gmail - Send Weekly Report to Leadership:</strong>
+                            <code>Subject: Weekly Customer Feedback Report - NPS: {{ $json.nps_score }}
+
+This Week's Insights:
+
+📊 NPS Score: {{ $json.nps_score }}
+✅ Promoters: {{ $json.promoters }} ({{ ($json.promoters/$json.total_responses*100).toFixed(1) }}%)
+❌ Detractors: {{ $json.detractors }} ({{ ($json.detractors/$json.total_responses*100).toFixed(1) }}%)
+
+Top Issues to Address:
+{{ #each $json.top_complaints }}
+{{ @index + 1 }}. {{ this[0] }}: {{ this[1] }} complaints
+{{ /each }}
+
+Sentiment Breakdown:
+😊 Positive: {{ $json.sentiment_breakdown.positive }}
+😐 Neutral: {{ $json.sentiment_breakdown.neutral }}
+😞 Negative: {{ $json.sentiment_breakdown.negative }}
+
+Full details: [Link to Airtable dashboard]</code>
+                        </li>
+                    </ol>
+                    
+                    <p><strong>Expected Results:</strong> 40-60% feedback response rate, identify and fix issues 5x faster, improve NPS by 15-25 points</p>
+                </div>
+            </div>
+
+            <h2>🤖 ADVANCED AI IMPLEMENTATIONS</h2>
+            
+            <div class="workflow-box">
+                <h4>Advanced AI #1: Dynamic Email Content Generator</h4>
+                <p><strong>Creates unique emails for each lead based on their behavior</strong></p>
+                
+                <div class="step">
+                    <strong>OpenAI Prompt Template:</strong>
+                    <code>You are an expert email copywriter.
+
+Generate a personalized sales email based on this lead's behavior:
+
+Lead Information:
+- Name: {{ $json.name }}
+- Company: {{ $json.company }}
+- Industry: {{ $json.industry }}
+- Website visited: {{ $json.pages_visited }}
+- Time on site: {{ $json.time_on_site }} minutes
+- Downloaded: {{ $json.downloaded_resources }}
+- Clicked: {{ $json.clicked_links }}
+
+Behavior Analysis:
+{{ $json.ai_behavior_analysis }}
+
+Email Requirements:
+- Subject line that references their specific interest
+- Opening that shows you understand their needs
+- 2-3 relevant case studies from {{ $json.industry }}
+- Clear CTA to book a demo
+- Length: 150-200 words
+- Tone: Professional but conversational
+- DO NOT sound like AI - be natural and human
+
+Return JSON:
+{
+  "subject": "...",
+  "preview_text": "...",
+  "body": "...",
+  "ps": "..."
+}</code>
+                </div>
+            </div>
+            
+            <div class="workflow-box">
+                <h4>Advanced AI #2: Meeting Notes → Follow-up Actions</h4>
+                <p><strong>Automatically creates tasks and follow-ups from sales calls</strong></p>
+                
+                <div class="step">
+                    <strong>Complete Workflow:</strong>
+                    <ol>
+                        <li><strong>Zoom Webhook:</strong> Recording available</li>
+                        <li><strong>AssemblyAI API:</strong> Transcribe recording
+                            <code>POST https://api.assemblyai.com/v2/transcript
+Body: {
+  "audio_url": "{{ $json.recording_url }}",
+  "speaker_labels": true
+}</code>
+                        </li>
+                        <li><strong>Wait for transcription:</strong></li>
+                        <li><strong>OpenAI GPT-4 - Analyze Meeting:</strong>
+                            <code>Analyze this sales call transcript and extract actionable insights:
+
+Meeting with: {{ $json.client_name }}
+Date: {{ $json.meeting_date }}
+
+Transcript:
+{{ $json.transcript }}
+
+Extract and return JSON:
+{
+  "meeting_summary": "2-3 sentence overview",
+  "client_pain_points": ["pain1", "pain2"],
+  "client_objections": ["objection1", "objection2"],
+  "commitments_we_made": [
+    {"action": "...", "deadline": "...", "owner": "..."}
+  ],
+  "commitments_they_made": [
+    {"action": "...", "deadline": "..."}
+  ],
+  "next_steps": ["step1", "step2"],
+  "decision_timeline": "immediate/30days/90days/unclear",
+  "deal_score": "1-10",
+  "recommended_follow_up": "...",
+  "budget_discussed": true/false,
+  "decision_makers_involved": ["person1", "person2"],
+  "red_flags": ["flag1", "flag2"] or [],
+  "key_quotes": ["quote1", "quote2"]
+}</code>
+                        </li>
+                        <li><strong>Function Node - Create Tasks:</strong>
+                            <code>const analysis = JSON.parse($input.item.json.output);
+const tasks = [];
+
+// Create tasks from our commitments
+for (const commitment of analysis.commitments_we_made) {
+  tasks.push({
+    json: {
+      title: commitment.action,
+      assignee: commitment.owner,
+      due_date: commitment.deadline,
+      priority: 'high',
+      client: $input.item.json.client_name,
+      type: 'commitment'
+    }
+  });
+}
+
+// Create follow-up task
+tasks.push({
+  json: {
+    title: `Follow up: ${analysis.recommended_follow_up}`,
+    assignee: 'sales_rep',
+    due_date: analysis.decision_timeline === 'immediate' ? '+2days' : '+1week',
+    priority: analysis.deal_score >= 7 ? 'high' : 'medium',
+    client: $input.item.json.client_name,
+    type: 'follow_up'
+  }
+});
+
+return tasks;</code>
+                        </li>
+                        <li><strong>Asana/ClickUp API:</strong> Create tasks</li>
+                        <li><strong>CRM Update:</strong> Add meeting notes and deal score</li>
+                        <li><strong>Gmail - Send Summary to Team:</strong>
+                            <code>Subject: Meeting Summary: {{ $json.client_name }}
+
+Meeting Date: {{ $json.meeting_date }}
+
+Summary: {{ $json.meeting_summary }}
+
+Deal Score: {{ $json.deal_score }}/10
+
+Pain Points:
+{{ $json.client_pain_points.join('\n') }}
+
+Our Commitments:
+{{ $json.commitments_we_made.map(c => `- ${c.action} (Due: ${c.deadline}, Owner: ${c.owner})`).join('\n') }}
+
+Their Commitments:
+{{ $json.commitments_they_made.map(c => `- ${c.action} (Due: ${c.deadline})`).join('\n') }}
+
+Next Steps:
+{{ $json.next_steps.join('\n') }}
+
+{{ $json.red_flags.length > 0 ? '⚠️ Red Flags:\n' + $json.red_flags.join('\n') : '' }}
+
+Full transcript: [Link]</code>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="tip">Remember: The best system is one that's actually running and making you money, even if it's simple. Perfection is the enemy of profit. START TODAY! 💰</div>
+        </div>
+        
+        <footer>
+            <p><strong>2026 Sales/Lead Gen Multi-Agent Systems Guide</strong></p>
+            <p>Created for Small Business Owners | Built with n8n</p>
+            <p>© 2026 - Your Sales Automation Journey Starts Here</p>
+        </footer>
+    </div>
+</body>
+</html>
